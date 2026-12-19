@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>DOM RELACJI — Prywatny Salon Doboru Psychologicznego · Trójmiasto</title>
+  <meta name="description" content="Prywatne biuro matrymonialne w Trójmieście prowadzone przez psycholożkę i seksuologa klinicznego mgr Lucynę Grochowską. Świadomy dobór partnerski dla osób 40+ i seniorów 60+ w pełnej dyskrecji (PL / RU)." />
+  <meta name="theme-color" content="#0B0B0D" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://domrelacji.pl/" />
+  <meta property="og:title" content="DOM RELACJI — Prywatny Salon Doboru Psychologicznego · Trójmiasto" />
+  <meta property="og:description" content="Prywatne biuro matrymonialne w Trójmieście prowadzone przez psycholożkę i seksuologa klinicznego. Zero publicznych profili, osobisty wywiad, sześć dyskretnych etapów." />
+  <meta property="og:image" content="https://domrelacji.pl/assets/hero-noir-salon.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <!-- Fast Entrance Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mark">DR</div>
+      <div class="preloader-sub" data-i18n="preloader_sub">PRYWATNY SALON DOBORU · TRÓJMIASTO</div>
+    </div>
+  </div>
+
+  <div class="cursor-halo" id="cursorHalo" aria-hidden="true"></div>
+  <div class="scroll-rail" id="scrollRail" aria-hidden="true"></div>
+
+  <header class="header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-monogram">DR</span>
+        <span class="brand-txt">Dom Relacji</span>
+      </a>
+
+      <nav class="nav" aria-label="Nawigacja główna">
+        <a href="#dla-kogo" data-i18n="nav_audience">Dla kogo</a>
+        <a href="#metodologia" data-i18n="nav_method">Metodologia</a>
+        <a href="#etapy" data-i18n="nav_stages">6 Etapów</a>
+        <a href="#wspolpraca" data-i18n="nav_tiers">Współpraca</a>
+        <a href="#zalozycielka" data-i18n="nav_founder">Założycielka</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="pl">PL</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+        <a href="#zaproszenie" class="btn-gold-outline hide-xs magnetic" data-i18n="nav_btn">Umów rozmowę</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav>
+      <a href="#dla-kogo" data-i18n="nav_audience">Dla kogo</a>
+      <a href="#metodologia" data-i18n="nav_method">Metodologia</a>
+      <a href="#etapy" data-i18n="nav_stages">6 Etapów</a>
+      <a href="#wspolpraca" data-i18n="nav_tiers">Współpraca</a>
+      <a href="#zalozycielka" data-i18n="nav_founder">Założycielka</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      <a href="#zaproszenie" data-i18n="nav_apply">Kontakt</a>
+    </nav>
+    <div class="mobile-drawer-meta">DOM RELACJI · GDYNIA · SOPOT · GDAŃSK</div>
+    <a href="tel:+48664411496" class="mobile-drawer-phone">+48 664 411 496</a>
+  </div>
+
+  <main id="top">
+    <!-- Full-Viewport Noir Hero -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="assets/hero-noir-salon.jpg" alt="Prywatny salon konsultacyjny Dom Relacji w Trójmieście" id="heroParallaxImg" />
+      </div>
+      <div class="hero-vignette"></div>
+
+      <div class="container hero-wrap">
+        <div class="hero-coords">
+          <span data-i18n="hero_coords_l">54°31'N 18°32'E · GDYNIA · SOPOT · GDAŃSK</span>
+          <span data-i18n="hero_coords_r">SPOTKANIA PO UMÓWIENIU · PL / RU</span>
+        </div>
+
+        <div class="hero-content">
+          <div>
+            <p class="eyebrow" data-i18n="hero_eye">PRYWATNA PRAKTYKA DOBORU PARTNERSKIEGO</p>
+            <h1 class="hero-title" data-i18n="hero_title">Prywatny salon <em>świadomego</em> doboru.</h1>
+          </div>
+          <div class="hero-right-panel">
+            <p class="hero-lead" data-i18n="hero_lead">Prywatne biuro matrymonialne w Trójmieście prowadzone osobiście przez psycholożkę i seksuologa klinicznego. Zamiast aplikacji randkowych — spokojna rozmowa, rzetelna analiza potrzeb relacyjnych i dyskretny dobór osób, z którymi naprawdę jest o czym budować przyszłość.</p>
+            <div class="hero-actions">
+              <a href="#zaproszenie" class="btn-gold magnetic" data-i18n="hero_cta">Umów poufną konsultację</a>
+              <a href="#etapy" class="link-subtle" data-i18n="hero_secondary">Zobacz 6 etapów</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="scroll-cue-line"></div>
+      </div>
+    </section>
+
+    <!-- Trust Strip (4 aligned columns incl. direct phone) -->
+    <div class="trust-strip">
+      <div class="container">
+        <div class="trust-grid cols-4">
+          <div class="trust-cell">
+            <span data-i18n="tr_1_l">Lokalizacja</span>
+            <strong data-i18n="tr_1_v">Gdynia · Sopot · Gdańsk</strong>
+          </div>
+          <div class="trust-cell">
+            <span data-i18n="tr_2_l">Prowadzenie procesu</span>
+            <strong data-i18n="tr_2_v">Psycholożka &amp; Seksuolog</strong>
+          </div>
+          <div class="trust-cell">
+            <span data-i18n="tr_3_l">Standard prywatności</span>
+            <strong data-i18n="tr_3_v">Zero publicznych profili</strong>
+          </div>
+          <div class="trust-cell">
+            <span data-i18n="tr_4_l">Telefon · 10:00–18:00</span>
+            <strong><a href="tel:+48664411496" class="trust-phone-link">+48 664 411 496</a></strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Founding Edition Callout (toggleable via CONFIG.foundingEdition in js/app.js) -->
+    <div class="founding-band" id="edycja-zalozycielska">
+      <div class="container">
+        <div class="founding-box reveal">
+          <div>
+            <span class="founding-pill" data-i18n="fe_pill">PIERWSZY NABÓR · TRÓJMIASTO</span>
+            <h2 class="founding-title" data-i18n="fe_title">Tworzymy pierwszą, kameralną bazę <em>40–60 osób</em>.</h2>
+            <p class="founding-desc" data-i18n="fe_desc">Na starcie zapraszamy pierwsze osoby z Trójmiasta do wpisu na warunkach założycielskich. Zasady współpracy oraz ewentualną opłatę za wstępną rozmowę i analizę omawiamy wprost jeszcze przed spotkaniem.</p>
+          </div>
+          <div>
+            <a href="#zaproszenie" class="btn-gold magnetic" data-i18n="fe_cta">Umów pierwszą rozmowę</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 01 / Comparison Cards -->
+    <section class="band" id="standard">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="diff_eye">01 / PODEJŚCIE</p>
+            <h2 class="sec-title" data-i18n="diff_title">Dlaczego <em>psychologia relacji</em> zmienia wszystko.</h2>
+          </div>
+          <p class="sec-sub" data-i18n="diff_sub">Kiedy wiesz już, czego chcesz od życia, nie szukasz przypadkowych znajomości — zależy Ci na spokoju, dyskrecji i realnym dopasowaniu.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="spot-card reveal">
+            <div class="card-tag" data-i18n="c1_tag">APLIKACJE RANDKOWE</div>
+            <h3 class="card-h" data-i18n="c1_h">Przypadek i brak prywatności</h3>
+            <p class="card-p" data-i18n="c1_p">Publiczne zdjęcia, powierzchowne algorytmy oraz brak jakiejkolwiek weryfikacji intencji i dojrzałości emocjonalnej.</p>
+            <ul class="card-list">
+              <li data-i18n="c1_l1">Zero prywatności w środowisku zawodowym</li>
+              <li data-i18n="c1_l2">Zmęczenie przypadkowymi rozmowami</li>
+              <li data-i18n="c1_l3">Brak analizy potrzeb relacyjnych</li>
+            </ul>
+          </article>
+
+          <article class="spot-card reveal">
+            <div class="card-tag" data-i18n="c2_tag">KLASYCZNE BIURA</div>
+            <h3 class="card-h" data-i18n="c2_h">Kryteria z kwestionariusza</h3>
+            <p class="card-p" data-i18n="c2_p">Tradycyjni swaci dopasowują wiek, wykształcenie i wygląd — rzadko sięgając głębiej niż lista deklaracji na papierze.</p>
+            <ul class="card-list">
+              <li data-i18n="c2_l1">Brak wykształcenia psychologicznego</li>
+              <li data-i18n="c2_l2">Pomijanie sfery intymnej i granic</li>
+              <li data-i18n="c2_l3">Powtarzalne rozczarowania mimo „dobrych parametrów”</li>
+            </ul>
+          </article>
+
+          <article class="spot-card is-featured reveal">
+            <div class="card-tag" data-i18n="c3_tag">DOM RELACJI · PRACA PSYCHOLOGA</div>
+            <h3 class="card-h" data-i18n="c3_h">Świadomy dobór</h3>
+            <p class="card-p" data-i18n="c3_p">Każde spotkanie poprzedza osobista rozmowa i analiza relacyjna prowadzona przez psycholożkę i seksuologa klinicznego.</p>
+            <ul class="card-list">
+              <li data-i18n="c3_l1">Zero publicznych profili — pełna dyskrecja</li>
+              <li data-i18n="c3_l2">Analiza więzi, wartości i zgodności intymnej</li>
+              <li data-i18n="c3_l3">Organizacja spotkań i rozmowa po każdej randce</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Two-Track Audience (40+ & Seniors 60+) -->
+    <section class="band" id="dla-kogo">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="aud_eye">02 / DLA KOGO JEST DOM RELACJI</p>
+            <h2 class="sec-title" data-i18n="aud_title">Dla osób 40+ oraz <em>seniorów 60+</em>.</h2>
+          </div>
+          <p class="sec-sub" data-i18n="aud_sub">Inaczej szuka się relacji w biegu między pracą a domem, a inaczej na spokojniejszym etapie życia. Dopasowujemy tempo i formę kontaktu do Ciebie.</p>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card reveal">
+            <div class="aud-tag" data-i18n="aud1_tag">35–55+ · AKTYWNI ZAWODOWO</div>
+            <h3 class="aud-title" data-i18n="aud1_title">Dla osób <em>zabieganych</em> i zdecydowanych.</h3>
+            <p class="aud-lead" data-i18n="aud1_lead">Dla osób z ustabilizowaną pozycją zawodową, które nie chcą tracić wieczorów na aplikacje randkowe i przypadkowe rozmowy.</p>
+            <ul class="aud-list">
+              <li data-i18n="aud1_l1">Oszczędność czasu — spotykasz tylko osoby, z którymi realnie warto usiąść do rozmowy</li>
+              <li data-i18n="aud1_l2">Wsparcie w wyjściu z powtarzalnych schematów po rozwodzie lub dłuższym rozstaniu</li>
+              <li data-i18n="aud1_l3">Pełna dyskrecja — nic nie pojawia się w internecie ani w środowisku zawodowym</li>
+              <li data-i18n="aud1_l4">Rozmowa uwzględniająca styl życia, dzieci, wartości oraz sferę intymną</li>
+            </ul>
+            <div class="aud-foot" data-i18n="aud1_foot">Najwygodniej: krótka wiadomość lub ankieta wstępna poniżej</div>
+          </article>
+
+          <article class="audience-card is-senior reveal">
+            <div class="aud-tag" data-i18n="aud2_tag">60+ · SENIORZY</div>
+            <h3 class="aud-title" data-i18n="aud2_title">Bliskość na <em>dojrzałym</em> etapie życia.</h3>
+            <p class="aud-lead" data-i18n="aud2_lead">Dla osób, które szukają dobrego towarzystwa na spacery, wyjścia i codzienność — bez internetu, bez pośpiechu i z gwarancją, że każdą osobę znamy osobiście.</p>
+            <ul class="aud-list">
+              <li data-i18n="aud2_l1">Bez komputera i formularzy — wystarczy telefon i spotkanie przy kawie w Gdyni</li>
+              <li data-i18n="aud2_l2">Bezpieczeństwo — spotykasz wyłącznie realne, osobiście zweryfikowane osoby</li>
+              <li data-i18n="aud2_l3">Pełen szacunek dla zdrowia, codziennych przyzwyczajeń i dorosłych dzieci</li>
+              <li data-i18n="aud2_l4">Możliwość relacji w modelu LAT (własne mieszkania przy pełnej wyłączności)</li>
+            </ul>
+            <div class="aud-foot" data-i18n="aud2_foot">Najwygodniej: bezpośredni telefon pod +48 664 411 496 (10:00–18:00)</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Methodology Split Showcase (5 Modules from Lucyna's notes + Sexology) -->
+    <section class="band" id="metodologia">
+      <div class="container method-grid">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="met_eye">03 / ROZMOWA DIAGNOSTYCZNA</p>
+          <h2 class="sec-title" data-i18n="met_title">O czym rozmawiamy podczas <em>wywiadu</em>.</h2>
+          <p style="color:var(--ink-muted);margin-top:16px;" data-i18n="met_lead">Ankieta to za mało, by dobrać dwie osoby na lata. Z każdym kandydatem przeprowadzamy osobistą, spokojną rozmowę w pięciu obszarach — dzięki temu oddzielamy życzenia na papierze od tego, co naprawdę działa w codziennym życiu.</p>
+
+          <div class="dim-list">
+            <button type="button" class="dim-btn is-active" data-dim="0">
+              <span class="dim-num">I.</span>
+              <span class="dim-name" data-i18n="dim_1_t">Historia relacyjna i gotowość</span>
+              <span class="dim-arrow">→</span>
+            </button>
+            <button type="button" class="dim-btn" data-dim="1">
+              <span class="dim-num">II.</span>
+              <span class="dim-name" data-i18n="dim_2_t">Codzienność i model związku (w tym LAT)</span>
+              <span class="dim-arrow">→</span>
+            </button>
+            <button type="button" class="dim-btn" data-dim="2">
+              <span class="dim-num">III.</span>
+              <span class="dim-name" data-i18n="dim_3_t">System wartości i finanse</span>
+              <span class="dim-arrow">→</span>
+            </button>
+            <button type="button" class="dim-btn" data-dim="3">
+              <span class="dim-num">IV.</span>
+              <span class="dim-name" data-i18n="dim_4_t">Komunikacja i styl przywiązania</span>
+              <span class="dim-arrow">→</span>
+            </button>
+            <button type="button" class="dim-btn" data-dim="4">
+              <span class="dim-num">V.</span>
+              <span class="dim-name" data-i18n="dim_5_t">Realne oczekiwania i sfera intymna</span>
+              <span class="dim-arrow">→</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="method-panel reveal">
+          <div class="method-photo">
+            <img src="assets/noir-intimacy-cups.jpg" alt="Dwie ciemne ceramiczne filiżanki na czarnym marmurze — symbol spotkania" />
+          </div>
+          <div class="method-readout">
+            <div class="method-readout-tag" id="dimTag" data-i18n="dim_1_tag">MODUŁ I · GOTOWOŚĆ DO ZWIĄZKU</div>
+            <h3 class="method-readout-title" id="dimTitle" data-i18n="dim_1_t">Historia relacyjna i gotowość</h3>
+            <p class="method-readout-desc" id="dimDesc" data-i18n="dim_1_d">Sprawdzamy, czy poprzednie rozdziały są naprawdę domknięte oraz czy szukasz partnera do wspólnego życia — a nie jedynie „plastra” na samotność czy opiekuna.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Interactive Roman-Numeral Dossier (6 Stages) -->
+    <section class="band" id="etapy">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="st_eye">04 / PRZEBIEG WSPÓŁPRACY</p>
+            <h2 class="sec-title" data-i18n="st_title">Sześć kroków od rozmowy do <em>spotkania</em>.</h2>
+          </div>
+          <p class="sec-sub" data-i18n="st_sub">Kliknij wybrany etap, aby zobaczyć, jak wygląda praca krok po kroku.</p>
+        </div>
+
+        <div class="dossier-shell reveal">
+          <div class="roman-tabs" id="romanTabs" role="tablist">
+            <button type="button" class="roman-btn is-active" data-stage="0" role="tab" aria-selected="true">I</button>
+            <button type="button" class="roman-btn" data-stage="1" role="tab" aria-selected="false">II</button>
+            <button type="button" class="roman-btn" data-stage="2" role="tab" aria-selected="false">III</button>
+            <button type="button" class="roman-btn" data-stage="3" role="tab" aria-selected="false">IV</button>
+            <button type="button" class="roman-btn" data-stage="4" role="tab" aria-selected="false">V</button>
+            <button type="button" class="roman-btn" data-stage="5" role="tab" aria-selected="false">VI</button>
+          </div>
+
+          <div class="dossier-stage">
+            <div class="dossier-num" id="dossierNum">I</div>
+            <div>
+              <h3 class="dossier-title" id="dossierTitle" data-i18n="s1_t">Konsultacja wstępna (Trójmiasto lub online)</h3>
+              <p class="dossier-desc" id="dossierDesc" data-i18n="s1_d">Spokojna rozmowa kwalifikacyjna w gabinecie lub online. Poznajemy Twoje cele, omawiamy gotowość do procesu i przedstawiamy indywidualną propozycję współpracy.</p>
+            </div>
+          </div>
+
+          <div class="dossier-all-list">
+            <button type="button" class="mini-stage is-active" data-stage="0"><strong>I.</strong> <span data-i18n="s1_short">Konsultacja wstępna</span></button>
+            <button type="button" class="mini-stage" data-stage="1"><strong>II.</strong> <span data-i18n="s2_short">Pogłębiony wywiad i profilowanie</span></button>
+            <button type="button" class="mini-stage" data-stage="2"><strong>III.</strong> <span data-i18n="s3_short">Indywidualny profil relacyjny</span></button>
+            <button type="button" class="mini-stage" data-stage="3"><strong>IV.</strong> <span data-i18n="s4_short">Poufny dobór kandydatów</span></button>
+            <button type="button" class="mini-stage" data-stage="4"><strong>V.</strong> <span data-i18n="s5_short">Zaaranżowane spotkanie</span></button>
+            <button type="button" class="mini-stage" data-stage="5"><strong>VI.</strong> <span data-i18n="s6_short">Rozmowa po spotkaniu</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panoramic Sunset Sea-View Salon Interlude -->
+    <div class="interlude">
+      <img src="assets/sunset-sea-salon.jpg" alt="Prywatny salon konsultacyjny z dwoma fotelami i widokiem na zachód słońca nad morzem" id="interludeImg" />
+      <div class="interlude-inner reveal">
+        <blockquote class="interlude-quote" data-i18n="inter_quote">„Dobra relacja nie zaczyna się od listy idealnych cech, lecz od rozmowy, w której nikogo nie trzeba udawać.”</blockquote>
+        <div class="interlude-loc" data-i18n="inter_loc">DOM RELACJI · GDYNIA · SOPOT · GDAŃSK</div>
+      </div>
+    </div>
+
+    <!-- 05 / Cooperation Models & Atelier Cross-Selling -->
+    <section class="band" id="wspolpraca">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="tie_eye">05 / FORMY WSPÓŁPRACY</p>
+            <h2 class="sec-title" data-i18n="tie_title">Jak możemy <em>współpracować</em>.</h2>
+          </div>
+          <p class="sec-sub" data-i18n="tie_sub">Szczegóły i wycenę omawiamy indywidualnie po pierwszej rozmowie. Teraz trwa pierwszy nabór do bazy w Trójmieście.</p>
+        </div>
+
+        <div class="tiers-grid">
+          <article class="tier-card tier-founding reveal">
+            <div class="tier-kicker" data-i18n="t1_k">01 / NA START</div>
+            <h3 class="tier-name" data-i18n="t1_n">Baza Założycielska</h3>
+            <p class="tier-sub" data-i18n="t1_s">Dla pierwszych 40–60 osób dołączających do bazy w Trójmieście.</p>
+            <ul class="tier-list">
+              <li data-i18n="t1_l1">Osobista rozmowa zapoznawcza i weryfikacja</li>
+              <li data-i18n="t1_l2">Poufny wpis do bazy — nic nie trafia do sieci</li>
+              <li data-i18n="t1_l3">Pierwszeństwo przy rozpoczynaniu pierwszych parowań</li>
+            </ul>
+            <div class="tier-price-note" data-i18n="t1_p">Warunki założycielskie (bezpłatnie lub z opłatą za wstępną analizę — do ustalenia przed spotkaniem)</div>
+            <a href="#zaproszenie" class="btn-gold-outline magnetic" style="text-align:center;" data-i18n="t_cta">Zapytaj o termin</a>
+          </article>
+
+          <article class="tier-card reveal">
+            <div class="tier-kicker" data-i18n="t2_k">02 / PÓŁROCZNA OPIEKA</div>
+            <h3 class="tier-name" data-i18n="t2_n">Opieka Aktywna</h3>
+            <p class="tier-sub" data-i18n="t2_s">Pełny proces psychologicznego doboru przez 6 miesięcy.</p>
+            <ul class="tier-list">
+              <li data-i18n="t2_l1">Pogłębiony wywiad i indywidualny profil relacyjny</li>
+              <li data-i18n="t2_l2">3–5 starannie wyselekcjonowanych propozycji</li>
+              <li data-i18n="t2_l3">Dyskretna organizacja pierwszego kontaktu i spotkania</li>
+            </ul>
+            <div class="tier-price-note" data-i18n="t2_p">Wycena indywidualna po pierwszej rozmowie</div>
+            <a href="#zaproszenie" class="btn-gold-outline magnetic" style="text-align:center;" data-i18n="t_cta">Zapytaj o termin</a>
+          </article>
+
+          <article class="tier-card is-vip reveal">
+            <div class="tier-kicker" data-i18n="t3_k">03 / INDYWIDUALNA OPIEKA</div>
+            <h3 class="tier-name" data-i18n="t3_n">Opieka VIP</h3>
+            <p class="tier-sub" data-i18n="t3_s">Indywidualne, priorytetowe poszukiwania prowadzone wyłącznie pod Twój profil.</p>
+            <ul class="tier-list">
+              <li data-i18n="t3_l1">Priorytetowy dobór i aktywne, dyskretne poszukiwanie kandydata poza obecną bazą</li>
+              <li data-i18n="t3_l2">Propozycje dopasowań bez sztywnego limitu w okresie współpracy</li>
+              <li data-i18n="t3_l3">Rozmowy przygotowujące przed spotkaniami i omówienie po każdej randce</li>
+            </ul>
+            <div class="tier-price-note" data-i18n="t3_p">Wycena indywidualna po pierwszej rozmowie</div>
+            <a href="#zaproszenie" class="btn-gold magnetic" style="justify-content:center;" data-i18n="t_cta">Zapytaj o termin</a>
+          </article>
+        </div>
+
+        <div class="atelier-extras reveal">
+          <div class="atelier-head">
+            <h3 class="atelier-title" data-i18n="ext_title">Wsparcie wizerunkowe i <em>warsztaty</em></h3>
+            <span class="eyebrow" style="margin:0;" data-i18n="ext_kicker">OPCJE DODATKOWE</span>
+          </div>
+          <div class="extras-grid">
+            <div class="extra-cell">
+              <span data-i18n="ex1_k">WIZERUNEK</span>
+              <h4 data-i18n="ex1_h">Sesja z fotografem portretowym</h4>
+              <p data-i18n="ex1_p">Naturalne, aktualne zdjęcia w spokojnej atmosferze — bez sztucznego pozowania.</p>
+            </div>
+            <div class="extra-cell">
+              <span data-i18n="ex2_k">STYL</span>
+              <h4 data-i18n="ex2_h">Konsultacja ze stylistą</h4>
+              <p data-i18n="ex2_p">Dyskretna pomoc w doborze stroju na pierwsze spotkania — tak, aby czuć się swobodnie i naturalnie.</p>
+            </div>
+            <div class="extra-cell">
+              <span data-i18n="ex3_k">KOMUNIKACJA</span>
+              <h4 data-i18n="ex3_h">Kameralne spotkania o relacjach</h4>
+              <p data-i18n="ex3_p">Praktyczne warsztaty w małym gronie o stawianiu granic, zaufaniu i spokojnej rozmowie na początku znajomości.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Founder Monograph -->
+    <section class="band" id="zalozycielka">
+      <div class="container founder-spread">
+        <div class="reveal">
+          <div class="img-frame">
+            <img src="assets/lucyna-grochowska-noir.jpg" alt="mgr Lucyna Grochowska — psycholożka i seksuolog kliniczny, Założycielka Domu Relacji" />
+          </div>
+          <p class="img-note" data-i18n="founder_note">mgr Lucyna Grochowska · Psycholożka, Seksuolog kliniczny · Gdynia</p>
+        </div>
+
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="f_eye">06 / PROWADZĄCA PROCES</p>
+          <h2 class="sec-title" data-i18n="f_name">mgr Lucyna <em>Grochowska</em></h2>
+          <p class="founder-bio" data-i18n="f_bio">Psycholożka z 8-letnim doświadczeniem klinicznym, psychotraumatolog, psychoterapeutka oraz seksuolog kliniczny (w trakcie certyfikacji). Konsultacje prowadzi osobiście w języku polskim i rosyjskim, pracując pod stałą superwizją.</p>
+
+          <div class="clinical-grid">
+            <div class="clin-box">
+              <span data-i18n="cb1_l">Praktyka psychologiczna</span>
+              <p data-i18n="cb1_v">Psycholożka · 8 lat doświadczenia klinicznego</p>
+            </div>
+            <div class="clin-box">
+              <span data-i18n="cb2_l">Bliskość i intymność</span>
+              <p data-i18n="cb2_v">Seksuolog kliniczny (w trakcie certyfikacji)</p>
+            </div>
+            <div class="clin-box">
+              <span data-i18n="cb3_l">Doświadczenie i relacje</span>
+              <p data-i18n="cb3_v">Psychotraumatolog · Psychoterapeutka (w trakcie certyfikacji)</p>
+            </div>
+            <div class="clin-box">
+              <span data-i18n="cb4_l">Standardy pracy</span>
+              <p data-i18n="cb4_v">Stała superwizja · Konsultacje PL i RU</p>
+            </div>
+          </div>
+
+          <div class="nda-banner">
+            <strong data-i18n="eth_h">Jasna granica: biuro a gabinet psychoterapii</strong>
+            <span data-i18n="eth_p">Nie łączymy ról: osoby korzystające z biura matrymonialnego nie są jednocześnie pacjentami psychoterapii u mgr Lucyny Grochowskiej, a obecni pacjenci gabinetu terapeutycznego nie są wpisywani do bazy biura. Usługa polega na psychologicznym doborze partnera i nie stanowi psychoterapii.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / Discretion & FAQ -->
+    <section class="band" id="faq">
+      <div class="container faq-layout">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="faq_eye">07 / OCHRONA PRYWATNOŚCI I PYTANIA</p>
+          <h2 class="sec-title" data-i18n="faq_title">Najważniejsze <em>kwestie</em>.</h2>
+          <div class="discretion-panel">
+            <h4 data-i18n="disc_title">Zero publicznych baz</h4>
+            <p data-i18n="disc_body">Twoja historia, zawód i wizerunek pozostają wyłącznie do wiadomości mgr Lucyny Grochowskiej. Wewnętrzne notatki psychologa nigdy nie są udostępniane kandydatom.</p>
+          </div>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span data-i18n="q1_q">Jak wygląda kwestia opłaty za wpis i pakiety?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner"><p data-i18n="q1_a">Na etapie tworzenia pierwszej bazy w Trójmieście zapraszamy na warunkach założycielskich — zasady oraz ewentualną opłatę za wstępną rozmowę i analizę potwierdzamy przed spotkaniem. Wycena pakietów Opieki Aktywnej i VIP ustalana jest indywidualnie po konsultacji wstępnej.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="q2_q">Kto ma dostęp do moich danych i zdjęć?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner"><p data-i18n="q2_a">Wyłącznie mgr Lucyna Grochowska. Żadne dane kontaktowe (nazwisko, telefon, adres) ani zdjęcia nie trafiają do internetu. Ograniczony opis i wizerunek pokazujemy wyłącznie zweryfikowanym kandydatom — zawsze za Twoją zgodą.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="q3_q">Czy seniorzy poradzą sobie bez komputera?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner"><p data-i18n="q3_a">Tak. Nie trzeba zakładać żadnego konta ani wypełniać formularza online. Wystarczy zadzwonić pod numer +48 664 411 496 (10:00–18:00) i umówić się na spokojne spotkanie przy kawie w gabinecie w Gdyni.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="q4_q">Czym różni się to od terapii?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner"><p data-i18n="q4_a">Celem procesu jest trafne poznanie kompatybilnego partnera w oparciu o psychologię relacji i seksuologię, a nie leczenie. Dokumentacja biura i gabinetu terapeutycznego jest całkowicie rozdzielona.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="q5_q">Czy bierzecie pod uwagę model LAT (osobne mieszkania)?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner"><p data-i18n="q5_a">Tak — w grupach 40+ i 60+ coraz więcej osób ceni wyłączny, bliski związek przy zachowaniu własnego domu i niezależności. Podczas wywiadu i w ankiecie wstępnej zawsze pytamy o preferowany model relacji.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / Direct Phone + Dual-Mode Application Form -->
+    <section class="band invite-section" id="zaproszenie">
+      <div class="container">
+        <div class="invite-card reveal">
+          <div class="invite-head">
+            <p class="eyebrow" data-i18n="inv_eye">08 / KONTAKT I ZGŁOSZENIE</p>
+            <h2 class="sec-title" data-i18n="inv_title">Porozmawiajmy <em>poufnie</em>.</h2>
+            <p style="color:var(--ink-muted);margin-top:14px;" data-i18n="inv_sub">Zadzwoń bezpośrednio albo wybierz formę kontaktu online — odpowiadamy osobiście w ciągu 48 godzin.</p>
+          </div>
+
+          <!-- Direct Phone Banner (essential for 60+ & VIPs) -->
+          <div class="direct-phone-bar">
+            <div class="dp-copy">
+              <strong data-i18n="dp_label">BEZPOŚREDNIA ROZMOWA TELEFONICZNA</strong>
+              <span data-i18n="dp_sub">Wolisz umówić spotkanie przy kawie bez wypełniania formularza?</span>
+            </div>
+            <div>
+              <a href="tel:+48664411496" class="dp-num">+48 664 411 496</a>
+              <span class="dp-hours" data-i18n="dp_hours">Odbieram w godz. 10:00–18:00</span>
+            </div>
+          </div>
+
+          <!-- Dual-Mode Switcher (toggleable via CONFIG.surveyEnabled) -->
+          <div class="form-mode-tabs" role="tablist">
+            <button type="button" class="mode-tab is-active" data-mode="quick" role="tab" aria-selected="true" data-i18n="tab_quick">Szybki kontakt</button>
+            <button type="button" class="mode-tab" data-mode="survey" role="tab" aria-selected="false" data-i18n="tab_survey">Ankieta wstępna (3 kroki)</button>
+          </div>
+
+          <!-- PANEL 1: Quick Contact Form -->
+          <div class="mode-panel is-active" id="panelQuick">
+            <form class="invite-form" id="noirForm">
+              <input type="text" id="nBot" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <div class="row-2">
+                <div class="f-group">
+                  <label for="nName" data-i18n="fn_name">Imię i nazwisko</label>
+                  <input id="nName" type="text" required data-i18n-placeholder="fn_name_p" placeholder="Twoje imię i nazwisko" />
+                </div>
+                <div class="f-group">
+                  <label for="nPhone" data-i18n="fn_phone">Telefon lub komunikator</label>
+                  <input id="nPhone" type="text" required placeholder="+48 ..." />
+                </div>
+              </div>
+
+              <div class="row-2">
+                <div class="f-group">
+                  <label for="nEmail" data-i18n="fn_email">Adres e-mail</label>
+                  <input id="nEmail" type="email" required placeholder="twoj@email.pl" />
+                </div>
+                <div class="f-group">
+                  <label for="nVenue" data-i18n="fn_venue">Preferowane miejsce konsultacji</label>
+                  <select id="nVenue">
+                    <option value="gdynia" data-i18n="fn_v1">Gdynia — spotkanie osobiste</option>
+                    <option value="sopot-gdansk" data-i18n="fn_v2">Sopot / Gdańsk — do uzgodnienia</option>
+                    <option value="online" data-i18n="fn_v3">Konsultacja online (wideo)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="f-group">
+                <label for="nPrefLang" data-i18n="fn_lang">Preferowany język rozmowy</label>
+                <select id="nPrefLang">
+                  <option value="pl" data-i18n="fn_l_pl">Język polski (PL)</option>
+                  <option value="ru" data-i18n="fn_l_ru">Język rosyjski (RU)</option>
+                </select>
+              </div>
+
+              <div class="f-group">
+                <label for="nNotes" data-i18n="fn_notes">Kilka słów o Twoich oczekiwaniach</label>
+                <textarea id="nNotes" rows="3" data-i18n-placeholder="fn_notes_p" placeholder="Czego szukasz na obecnym etapie życia?"></textarea>
+              </div>
+
+              <label class="rodo-check">
+                <input type="checkbox" required />
+                <span>
+                  <span data-i18n="fn_rodo_pre">Wyrażam zgodę na kontakt w sprawie konsultacji wstępnej i zapoznałem/am się z </span>
+                  <a href="polityka-prywatnosci.html" data-i18n="fn_rodo_link">Polityką Prywatności</a>.
+                </span>
+              </label>
+
+              <div class="invite-val" data-i18n="inv_val">Warunki współpracy i ewentualna opłata za wstępną analizę potwierdzane są indywidualnie · Pełna poufność</div>
+
+              <div style="text-align:center;">
+                <button type="submit" class="btn-gold magnetic" id="noirSubmitBtn" data-i18n="fn_submit">Wyślij zgłoszenie</button>
+              </div>
+
+              <div class="submit-ok" id="noirStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- PANEL 2: 3-Step Preliminary Questionnaire -->
+          <div class="mode-panel" id="panelSurvey">
+            <form class="invite-form" id="surveyForm" novalidate>
+              <input type="text" id="sBot" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <div class="survey-progress-head">
+                <span id="surveyStepLabel" data-i18n="sv_step_1_lbl">Krok I / III · Dane podstawowe</span>
+                <span id="surveyPct">33%</span>
+              </div>
+              <div class="survey-bar"><div class="survey-bar-fill" id="surveyBarFill"></div></div>
+
+              <!-- STEP 1 -->
+              <div class="survey-step is-active" data-step="0">
+                <div class="row-2">
+                  <div class="f-group">
+                    <label for="svName" data-i18n="sv_name">Imię i nazwisko</label>
+                    <input id="svName" type="text" required data-i18n-placeholder="fn_name_p" placeholder="Twoje imię i nazwisko" />
+                  </div>
+                  <div class="f-group">
+                    <label for="svAge" data-i18n="sv_age">Wiek</label>
+                    <input id="svAge" type="number" min="18" max="99" required data-i18n-placeholder="sv_age_p" placeholder="np. 48" />
+                  </div>
+                </div>
+                <div class="row-2">
+                  <div class="f-group">
+                    <label for="svCity" data-i18n="sv_city">Miejscowość</label>
+                    <input id="svCity" type="text" required data-i18n-placeholder="sv_city_p" placeholder="Gdynia / Sopot / Gdańsk" />
+                  </div>
+                  <div class="f-group">
+                    <label for="svJob" data-i18n="sv_job">Wykształcenie / zawód lub status emerytalny</label>
+                    <input id="svJob" type="text" required data-i18n-placeholder="sv_job_p" placeholder="np. wyższe, architekt / emerytura" />
+                  </div>
+                </div>
+                <div class="row-2">
+                  <div class="f-group">
+                    <label for="svMarital" data-i18n="sv_marital">Stan cywilny</label>
+                    <select id="svMarital" required>
+                      <option value="single" data-i18n="sv_m_1">Panna / Kawaler</option>
+                      <option value="divorced" data-i18n="sv_m_2">Po rozwodzie</option>
+                      <option value="widowed" data-i18n="sv_m_3">Wdowa / Wdowiec</option>
+                    </select>
+                  </div>
+                  <div class="f-group">
+                    <label for="svKids" data-i18n="sv_kids">Dzieci (wiek, czy mieszkają razem)</label>
+                    <input id="svKids" type="text" data-i18n-placeholder="sv_kids_p" placeholder="np. brak / syn dorosły, mieszka osobno" />
+                  </div>
+                </div>
+                <div class="f-group">
+                  <label for="svPartnerKids" data-i18n="sv_pkids">Stosunek do posiadania dzieci przez partnera</label>
+                  <select id="svPartnerKids">
+                    <option value="open" data-i18n="sv_pk_1">Otwartość / akceptuję</option>
+                    <option value="adult-only" data-i18n="sv_pk_2">Preferuję dorosłe dzieci</option>
+                    <option value="no" data-i18n="sv_pk_3">Preferuję bez dzieci</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- STEP 2 -->
+              <div class="survey-step" data-step="1">
+                <div class="row-2">
+                  <div class="f-group">
+                    <label for="svHabits" data-i18n="sv_habits">Używki (papierosy, alkohol)</label>
+                    <select id="svHabits">
+                      <option value="none" data-i18n="sv_h_1">Nie palę / okazjonalnie lub wcale</option>
+                      <option value="smoke-occasional" data-i18n="sv_h_2">Palę okazjonalnie</option>
+                      <option value="smoke-yes" data-i18n="sv_h_3">Palę regularnie</option>
+                    </select>
+                  </div>
+                  <div class="f-group">
+                    <label for="svPets" data-i18n="sv_pets">Stosunek do zwierząt</label>
+                    <select id="svPets">
+                      <option value="love" data-i18n="sv_p_1">Lubię zwierzęta / mam pupila</option>
+                      <option value="neutral" data-i18n="sv_p_2">Neutralny</option>
+                      <option value="no" data-i18n="sv_p_3">Wolę bez zwierząt (np. alergia)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="row-2">
+                  <div class="f-group">
+                    <label for="svActivity" data-i18n="sv_activity">Aktywność fizyczna i mobilność (ważne dla 60+)</label>
+                    <input id="svActivity" type="text" data-i18n-placeholder="sv_activity_p" placeholder="np. spacery, podróże, w pełni mobilny/a" />
+                  </div>
+                  <div class="f-group">
+                    <label for="svModel" data-i18n="sv_model">Preferowany model relacji</label>
+                    <select id="svModel">
+                      <option value="flex" data-i18n="sv_mod_1">Elastycznie — wyjdzie w relacji</option>
+                      <option value="together" data-i18n="sv_mod_2">Docelowo wspólne zamieszkanie</option>
+                      <option value="lat" data-i18n="sv_mod_3">LAT — wyłączność, lecz osobne mieszkania</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="f-group">
+                  <label for="svHealth" data-i18n="sv_health">Ogólny stan zdrowia / ważne kwestie życiowe (opcjonalnie)</label>
+                  <textarea id="svHealth" rows="2" data-i18n-placeholder="sv_health_p" placeholder="Opcjonalnie — informacje podlegają ochronie art. 9 RODO"></textarea>
+                </div>
+              </div>
+
+              <!-- STEP 3 -->
+              <div class="survey-step" data-step="2">
+                <div class="row-2">
+                  <div class="f-group">
+                    <label for="svTargetAge" data-i18n="sv_tage">Preferowany przedział wiekowy partnera</label>
+                    <input id="svTargetAge" type="text" required data-i18n-placeholder="sv_tage_p" placeholder="np. 42–55 lat" />
+                  </div>
+                  <div class="f-group">
+                    <label for="svDistance" data-i18n="sv_dist">Maks. odległość / przeprowadzka</label>
+                    <input id="svDistance" type="text" data-i18n-placeholder="sv_dist_p" placeholder="np. tylko Trójmiasto / do 100 km" />
+                  </div>
+                </div>
+                <div class="row-2">
+                  <div class="f-group">
+                    <label for="svPhone" data-i18n="fn_phone">Telefon lub komunikator</label>
+                    <input id="svPhone" type="text" required placeholder="+48 ..." />
+                  </div>
+                  <div class="f-group">
+                    <label for="svEmail" data-i18n="fn_email">Adres e-mail</label>
+                    <input id="svEmail" type="email" required placeholder="twoj@email.pl" />
+                  </div>
+                </div>
+                <div class="f-group">
+                  <label for="svLang" data-i18n="fn_lang">Preferowany język rozmowy</label>
+                  <select id="svLang">
+                    <option value="pl" data-i18n="fn_l_pl">Język polski (PL)</option>
+                    <option value="ru" data-i18n="fn_l_ru">Język rosyjski (RU)</option>
+                  </select>
+                </div>
+                <div class="f-group">
+                  <label for="svExtra" data-i18n="sv_extra">Czego najbardziej oczekujesz od relacji?</label>
+                  <textarea id="svExtra" rows="2" data-i18n-placeholder="fn_notes_p" placeholder="Czego szukasz na obecnym etapie życia?"></textarea>
+                </div>
+
+                <label class="rodo-check">
+                  <input type="checkbox" id="svConsentContact" required />
+                  <span>
+                    <span data-i18n="fn_rodo_pre">Wyrażam zgodę na kontakt w sprawie konsultacji wstępnej i zapoznałem/am się z </span>
+                    <a href="polityka-prywatnosci.html" data-i18n="fn_rodo_link">Polityką Prywatności</a>.
+                  </span>
+                </label>
+
+                <label class="rodo-check">
+                  <input type="checkbox" id="svConsentArt9" required />
+                  <span data-i18n="sv_rodo_art9">Wyrażam wyraźną zgodę na przetwarzanie dobrowolnie podanych danych szczególnych kategorii (art. 9 ust. 2 lit. a RODO) wyłącznie w celu analizy dopasowania i kojarzenia par.</span>
+                </label>
+              </div>
+
+              <div class="survey-err" id="surveyErr" data-i18n="sv_err">Uzupełnij wymagane pola i zgody przed przejściem dalej.</div>
+
+              <div class="survey-nav">
+                <button type="button" class="btn-back" id="svPrevBtn" style="visibility:hidden;" data-i18n="sv_prev">← Wstecz</button>
+                <button type="button" class="btn-gold magnetic" id="svNextBtn" data-i18n="sv_next">Dalej →</button>
+                <button type="submit" class="btn-gold magnetic" id="svSubmitBtn" style="display:none;" data-i18n="sv_submit">Wyślij ankietę wstępną</button>
+              </div>
+
+              <div class="submit-ok" id="surveyStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-flex">
+      <span>DOM RELACJI · domrelacji.pl · <span data-i18n="foot_loc">Trójmiasto (Gdynia · Sopot · Gdańsk)</span> · <a href="tel:+48664411496" style="color:var(--gold);text-decoration:none;">+48 664 411 496</a></span>
+      <div class="foot-links">
+        <a href="polityka-prywatnosci.html" data-i18n="foot_privacy">Polityka Prywatności</a>
+        <a href="#top" data-i18n="foot_top">Powrót na górę ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

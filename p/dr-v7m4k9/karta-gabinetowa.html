@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>DOM RELACJI — Karta Wywiadu Gabinetowego i Zgody RODO (do druku A4)</title>
+  <style>
+    :root {
+      --ink: #1B1917;
+      --muted: #5A534C;
+      --accent: #7A5C3A;
+      --line: #CFC7BC;
+      --soft: #F7F4EF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      color: var(--ink);
+      background: #E8E3DC;
+      font-size: 11px;
+      line-height: 1.48;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #141418;
+      color: #ECE6DC;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+    }
+    .toolbar strong { color: #C5A47E; letter-spacing: 0.08em; }
+    .toolbar button {
+      background: #C5A47E;
+      color: #0B0B0D;
+      border: 0;
+      padding: 9px 18px;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .toolbar button:hover { background: #DFC39F; }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 18px auto;
+      background: #fff;
+      padding: 16mm 16mm 15mm;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+      position: relative;
+      page-break-after: always;
+    }
+    .page:last-of-type { page-break-after: auto; }
+
+    .doc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+    .doc-brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .doc-meta {
+      font-size: 9.5px;
+      color: var(--muted);
+      text-align: right;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 19px;
+      font-weight: normal;
+      margin-bottom: 4px;
+    }
+    .subtitle {
+      font-size: 10.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 10.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--soft);
+      border-left: 3px solid var(--accent);
+      padding: 5px 9px;
+      margin: 12px 0 8px;
+    }
+    .confidential-banner {
+      border: 1.5px solid #7A2330;
+      background: #FAF3F4;
+      color: #681D29;
+      padding: 7px 11px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px 16px;
+      margin-bottom: 8px;
+    }
+    .field {
+      margin-bottom: 8px;
+    }
+    .field label {
+      display: block;
+      font-size: 9.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+    .line {
+      border-bottom: 1px solid var(--line);
+      min-height: 19px;
+    }
+    .box {
+      border: 1px solid var(--line);
+      min-height: 44px;
+      padding: 5px 7px;
+    }
+    .box.tall { min-height: 62px; }
+    .box.xl { min-height: 82px; }
+
+    .q-text {
+      font-style: italic;
+      color: var(--ink);
+      margin-bottom: 3px;
+      font-size: 10.5px;
+    }
+    .hint {
+      font-size: 9.5px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin: 5px 0 8px;
+      font-size: 10.5px;
+    }
+    .cb {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .sq {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border: 1px solid var(--ink);
+      flex-shrink: 0;
+    }
+
+    .scale-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin: 6px 0 8px;
+      font-size: 11px;
+    }
+    .scale-dot {
+      display: inline-grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border: 1px solid var(--ink);
+      border-radius: 50%;
+      font-weight: 600;
+    }
+
+    .consent-card {
+      border: 1px solid var(--line);
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      background: #FCFBF9;
+    }
+    .consent-card h3 {
+      font-size: 10.5px;
+      margin-bottom: 4px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .consent-card p { font-size: 9.8px; color: var(--muted); line-height: 1.44; }
+
+    .ethics-box {
+      border: 1px solid var(--accent);
+      background: var(--soft);
+      padding: 8px 11px;
+      font-size: 9.8px;
+      margin: 10px 0 14px;
+    }
+
+    .sig-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-top: 26px;
+    }
+    .sig-line {
+      border-top: 1px solid var(--ink);
+      padding-top: 4px;
+      font-size: 9.5px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .page-foot {
+      position: absolute;
+      left: 16mm;
+      right: 16mm;
+      bottom: 9mm;
+      border-top: 1px solid var(--line);
+      padding-top: 5px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      color: var(--muted);
+    }
+
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none !important; }
+      .page {
+        margin: 0;
+        box-shadow: none;
+        width: 210mm;
+        min-height: 296mm;
+      }
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>DOM RELACJI</strong> · Karta wywiadu gabinetowego i zgody RODO (do druku / zapisu jako PDF A4)</span>
+    <button type="button" onclick="window.print()">Drukuj / Zapisz jako PDF (A4)</button>
+  </div>
+
+  <!-- STRONA 1: ANKIETA WSTĘPNA -->
+  <section class="page">
+    <div class="doc-head">
+      <div class="doc-brand">Dom Relacji</div>
+      <div class="doc-meta">Dokumentacja prywatna · Strona 1 / 4<br />ul. Chwarznieńska 136–138, Gdynia</div>
+    </div>
+
+    <h1>Ankieta Wstępna Klienta</h1>
+    <p class="subtitle">Dane twarde i weryfikacja podstawowych kryteriów doboru. Formularz przechowywany osobno od dokumentacji medycznej/terapeutycznej.</p>
+
+    <h2>1. Dane podstawowe</h2>
+    <div class="grid-2">
+      <div class="field"><label>Imię i nazwisko</label><div class="line"></div></div>
+      <div class="field"><label>Wiek / rok urodzenia</label><div class="line"></div></div>
+      <div class="field"><label>Miejscowość / dzielnica</label><div class="line"></div></div>
+      <div class="field"><label>Telefon / e-mail</label><div class="line"></div></div>
+      <div class="field"><label>Wykształcenie</label><div class="line"></div></div>
+      <div class="field"><label>Zawód lub status emerytalny</label><div class="line"></div></div>
+    </div>
+
+    <h2>2. Status prawny i rodzinny</h2>
+    <div class="field">
+      <label>Stan cywilny</label>
+      <div class="checks">
+        <span class="cb"><span class="sq"></span> Panna / Kawaler</span>
+        <span class="cb"><span class="sq"></span> Po rozwodzie</span>
+        <span class="cb"><span class="sq"></span> Wdowa / Wdowiec</span>
+        <span class="cb"><span class="sq"></span> Inny: _______________________</span>
+      </div>
+    </div>
+    <div class="field">
+      <label>Czy posiada Pani/Pan dzieci? (wiek, czy mieszkają razem)</label>
+      <div class="box"></div>
+    </div>
+    <div class="field">
+      <label>Stosunek do posiadania dzieci przez partnera</label>
+      <div class="checks">
+        <span class="cb"><span class="sq"></span> Akceptuję</span>
+        <span class="cb"><span class="sq"></span> Preferuję dorosłe dzieci</span>
+        <span class="cb"><span class="sq"></span> Preferuję bez dzieci</span>
+      </div>
+    </div>
+
+    <h2>3. Styl życia i mobilność</h2>
+    <div class="field">
+      <label>Używki (papierosy, alkohol)</label>
+      <div class="checks">
+        <span class="cb"><span class="sq"></span> Nie palę</span>
+        <span class="cb"><span class="sq"></span> Palę okazjonalnie</span>
+        <span class="cb"><span class="sq"></span> Palę regularnie</span>
+        <span class="cb"><span class="sq"></span> Alkohol: wcale / okazjonalnie</span>
+      </div>
+    </div>
+    <div class="field">
+      <label>Stosunek do zwierząt</label>
+      <div class="checks">
+        <span class="cb"><span class="sq"></span> Mam / lubię zwierzęta</span>
+        <span class="cb"><span class="sq"></span> Neutralny</span>
+        <span class="cb"><span class="sq"></span> Wolę bez zwierząt (alergia itp.)</span>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="field"><label>Aktywność fizyczna i spędzanie czasu wolnego</label><div class="box"></div></div>
+      <div class="field"><label>Mobilność / ogólny stan zdrowia (ważne dla 60+)</label><div class="box"></div></div>
+    </div>
+
+    <h2>4. Kogo szukasz (kryteria twarde)</h2>
+    <div class="grid-2">
+      <div class="field"><label>Preferowany przedział wiekowy partnera</label><div class="line"></div></div>
+      <div class="field"><label>Maksymalna odległość zamieszkania</label><div class="line"></div></div>
+    </div>
+    <div class="field">
+      <label>Gotowość do przeprowadzki / relacji na odległość</label>
+      <div class="checks">
+        <span class="cb"><span class="sq"></span> Tylko Trójmiasto</span>
+        <span class="cb"><span class="sq"></span> Do ____ km</span>
+        <span class="cb"><span class="sq"></span> Rozważam przeprowadzkę</span>
+      </div>
+    </div>
+    <div class="field">
+      <label>Preferowany model związku</label>
+      <div class="checks">
+        <span class="cb"><span class="sq"></span> Wspólne zamieszkanie</span>
+        <span class="cb"><span class="sq"></span> LAT (osobne mieszkania, wyłączność)</span>
+        <span class="cb"><span class="sq"></span> Elastycznie</span>
+      </div>
+    </div>
+    <div class="field">
+      <label>Kod / numer teczki (wypełnia psycholog): ____________________ &nbsp;&nbsp; Data wypełnienia: ____________________</label>
+    </div>
+
+    <div class="page-foot">
+      <span>DOM RELACJI · mgr Lucyna Grochowska</span>
+      <span>Ankieta wstępna klienta (1/4)</span>
+    </div>
+  </section>
+
+  <!-- STRONA 2: ETAP II — WYWIAD POGŁĘBIONY -->
+  <section class="page">
+    <div class="doc-head">
+      <div class="doc-brand">Dom Relacji</div>
+      <div class="doc-meta">Etap II · Wywiad w gabinecie · Strona 2 / 4<br />Kod klienta: ___________________</div>
+    </div>
+
+    <h1>Wywiad Pogłębiony — 5 Modułów Relacyjnych</h1>
+    <p class="subtitle">Diagnoza potrzeb, stylu przywiązania, wartości, sfery intymnej i ewentualnych sygnałów ostrzegawczych.</p>
+
+    <h2>Moduł 1 — Historia relacyjna i gotowość do związku</h2>
+    <p class="q-text">„Jak wyglądały Pani/Pana dotychczasowe ważne relacje i ile czasu minęło od zakończenia ostatniej?”</p>
+    <p class="hint">Obszar obserwacji: domknięcie żałoby / rozstania; czy szuka partnera, czy jedynie „plastra” na samotność lub opiekuna.</p>
+    <div class="box tall"></div>
+
+    <h2>Moduł 2 — Więź codzienności i model związku</h2>
+    <p class="q-text">„Jak wyobraża sobie Pan/Pani idealny zwykły weekend we dwoje?”</p>
+    <p class="hint">Obszar obserwacji: bliskość vs autonomia; wspólne gospodarstwo domowe czy model LAT (Living Apart Together).</p>
+    <div class="box tall"></div>
+
+    <h2>Moduł 3 — System wartości i kwestie światopoglądowe</h2>
+    <p class="q-text">„Co w życiu jest absolutnie nienegocjowalne, a gdzie potrafi Pan/Pani iść na kompromis?”</p>
+    <p class="hint">Obszar obserwacji: wiara/religia, światopogląd, podejście do finansów (wspólnota vs niezależność przy dorosłych dzieciach i dziedziczeniu).</p>
+    <div class="box tall"></div>
+
+    <h2>Moduł 4 — Komunikacja i radzenie sobie w konflikcie</h2>
+    <p class="q-text">„Co zazwyczaj budzi w Panu/Pani irytację u innych i jak reaguje Pan/Pani podczas konfliktu?”</p>
+    <p class="hint">Obszar obserwacji: styl przywiązania (lękowy / unikający / bezpieczny), dojrzałość emocjonalna, „ciche dni” lub wybuchowość.</p>
+    <div class="box tall"></div>
+
+    <h2>Moduł 5 — Oczekiwania realne vs idealistyczne oraz sfera intymna</h2>
+    <p class="q-text">„Jakie trzy cechy charakteru musi mieć partner, a jakie trzy zachowania są nie do zaakceptowania?”</p>
+    <p class="hint">Obszar obserwacji: realizm wymagań vs mechanizm obronny (szukanie „ideału bez wad”), temperament i zgodność intymna (seksuologia).</p>
+    <div class="box tall"></div>
+
+    <h2>Wskazówki praktyczne — grupa Seniorzy 60+</h2>
+    <p class="q-text">Kwestie zdrowotne i opiekuńcze · relacje z dorosłymi dziećmi · wsparcie rodziny</p>
+    <div class="checks">
+      <span class="cb"><span class="sq"></span> Szuka partnera do aktywnego życia</span>
+      <span class="cb"><span class="sq"></span> Akceptuje ograniczenia zdrowotne partnera</span>
+      <span class="cb"><span class="sq"></span> Dzieci wspierają decyzję</span>
+    </div>
+    <div class="box"></div>
+
+    <div class="page-foot">
+      <span>DOM RELACJI · mgr Lucyna Grochowska</span>
+      <span>Etap II — Wywiad pogłębiony (2/4)</span>
+    </div>
+  </section>
+
+  <!-- STRONA 3: MODUŁ III — POUFNE NOTATKI WŁASNE PSYCHOLOGA -->
+  <section class="page">
+    <div class="doc-head">
+      <div class="doc-brand">Dom Relacji</div>
+      <div class="doc-meta">Moduł III · Strona 3 / 4<br />Kod klienta: ___________________</div>
+    </div>
+
+    <div class="confidential-banner">
+      Poufne — Wyłącznie do użytku wewnętrznego psychologa · Nigdy nie udostępniać kandydatom
+    </div>
+
+    <h1>Notatki Własne Psychologa (Karta Oceny)</h1>
+    <p class="subtitle">Wypełniane po wyjściu klienta. Objęte zasadą minimalizacji danych oraz ścisłą tajemnicą zawodową.</p>
+
+    <h2>1. Poziom energii i temperament</h2>
+    <p class="hint">Np. introwertyk domator / ekstrawertyk lubiący podróże, spotkania i taniec; tempo życia i rozmowy.</p>
+    <div class="box xl"></div>
+
+    <h2>2. Autoprezentacja i zadbanie</h2>
+    <p class="hint">Wrażenie z pierwszego kontaktu, otwartość, kultura osobista, ewentualna rekomendacja sesji fotograficznej lub stylisty.</p>
+    <div class="box xl"></div>
+
+    <h2>3. Ocena gotowości do relacji (skala 1–5)</h2>
+    <div class="scale-row">
+      <span class="scale-dot">1</span>
+      <span class="scale-dot">2</span>
+      <span class="scale-dot">3</span>
+      <span class="scale-dot">4</span>
+      <span class="scale-dot">5</span>
+      <span style="margin-left:10px;color:var(--muted);font-size:10px;">(1 — brak gotowości / żałoba nieprzepracowana · 5 — pełna dojrzała gotowość)</span>
+    </div>
+    <p class="hint">Uzasadnienie oceny / ewentualne obszary wsparcia przed pierwszą randką (np. lęk przed odrzuceniem, wycofanie):</p>
+    <div class="box xl"></div>
+
+    <h2>4. Rekomendowany typ partnera</h2>
+    <p class="hint">Krótki profil psychologiczny osoby, która najlepiej zrównoważy klienta i stworzy z nim bezpieczną relację:</p>
+    <div class="box xl"></div>
+
+    <h2>5. Czerwone flagi / obserwacje do weryfikacji</h2>
+    <div class="box tall"></div>
+
+    <div class="page-foot">
+      <span>DOM RELACJI · POUFNE (Tylko do archiwum psychologa)</span>
+      <span>Moduł III — Karta oceny (3/4)</span>
+    </div>
+  </section>
+
+  <!-- STRONA 4: PAKIET 3 ZGÓD RODO I KLAUZULA INFORMACYJNA -->
+  <section class="page">
+    <div class="doc-head">
+      <div class="doc-brand">Dom Relacji</div>
+      <div class="doc-meta">RODO / GDPR · Strona 4 / 4<br />Załącznik do teczki klienta</div>
+    </div>
+
+    <h1>Zgody RODO i Oświadczenia Klienta</h1>
+    <p class="subtitle">Administrator danych: <strong>mgr Lucyna Grochowska — Gabinet Psychologiczno-Psychoterapeutyczny</strong>, ul. Chwarznieńska 136–138, 81-602 Gdynia · e-mail: euro169@wp.pl · tel.: +48 664 411 496.</p>
+
+    <div class="consent-card">
+      <h3><span class="sq"></span> 1. Zgoda na przetwarzanie danych szczególnych kategorii (art. 9 ust. 2 lit. a RODO — wymagana)</h3>
+      <p>Wyrażam wyraźną zgodę na przetwarzanie moich danych osobowych, w tym danych szczególnych kategorii (m.in. dotyczących stanu zdrowia, mobilności, światopoglądu, przekonań oraz sfery intymnej), podanych przeze mnie dobrowolnie w ankiecie oraz podczas wywiadu matrymonialno-psychologicznego, przez Administratora w celu realizacji usług kojarzenia par, analizy dopasowania psychologicznego oraz przedstawiania ofert matrymonialnych.</p>
+    </div>
+
+    <div class="consent-card">
+      <h3><span class="sq"></span> 2. Zgoda na udostępnianie profilu i wizerunku zweryfikowanym kandydatom (wymagana do działania biura)</h3>
+      <p>Wyrażam zgodę na udostępnianie mojego wyselekcjonowanego opisu profilowego (bez danych kontaktowych, takich jak nazwisko, dokładny adres czy numer telefonu) oraz mojego wizerunku (zdjęć) potencjalnym kandydatom na partnera — wyłącznie po ich uprzedniej osobistej weryfikacji przez Administratora i po mojej każdorazowej akceptacji (lub w ramach ustalonego w umowie procesu prezentacji ofert).</p>
+    </div>
+
+    <div class="consent-card">
+      <h3><span class="sq"></span> 3. Zgoda na kontakt telefoniczny i elektroniczny (wymagana)</h3>
+      <p>Wyrażam zgodę na kontakt telefoniczny oraz drogą elektroniczną (e-mail / SMS) przez Administratora w celu realizacji usługi matrymonialnej, umawiania spotkań oraz przekazywania propozycji dopasowań.</p>
+    </div>
+
+    <div class="ethics-box">
+      <strong>Zasada etyczna (rozdzielenie biura i psychoterapii):</strong> Korzystanie z usług biura matrymonialnego <strong>nie jest psychoterapią</strong> i wyklucza jednoczesne prowadzenie psychoterapii indywidualnej lub terapii par przez Usługodawcę. Dokumentacja biura matrymonialnego jest całkowicie rozdzielona od dokumentacji medycznej/terapeutycznej gabinetu. Wewnętrzne „Notatki własne psychologa” nie podlegają udostępnianiu kandydatom.
+    </div>
+
+    <h2>Klauzula informacyjna RODO (skrót)</h2>
+    <p style="font-size:9.6px;color:var(--muted);line-height:1.48;margin-bottom:6px;">
+      <strong>Podstawy prawne:</strong> art. 6 ust. 1 lit. b RODO (realizacja usługi), art. 9 ust. 2 lit. a RODO (dane szczególne za zgodą), art. 6 ust. 1 lit. c RODO (obowiązki podatkowe/księgowe).<br />
+      <strong>Odbiorcy danych:</strong> wyłącznie podmioty wspierające działalność (biuro rachunkowe, hosting/poczta na umowach powierzenia) oraz — bez danych teleadresowych — zweryfikowani kandydaci za zgodą Klienta.<br />
+      <strong>Okres przechowywania:</strong> do wycofania zgody lub zakończenia umowy, a następnie przez czas wymagany przepisami prawa (np. podatkowego).<br />
+      <strong>Prawa Klienta:</strong> dostęp do danych, sprostowanie, usunięcie, ograniczenie przetwarzania, przenoszenie danych, wycofanie zgód w dowolnym momencie oraz skarga do Prezesa UODO.<br />
+      <strong>Dobrowolność:</strong> podanie danych jest dobrowolne, lecz niezbędne do realizacji usługi matrymonialnej.
+    </p>
+
+    <p style="font-size:9.8px;margin-top:12px;"><em>Oświadczam, że zostałem/am poinformowany/a o możliwości wycofania powyższych zgód w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania dokonanego przed ich cofnięciem. (Wzór ma charakter organizacyjny — przed masowym wdrożeniem warto skonsultować z prawnikiem RODO.)</em></p>
+
+    <div class="sig-row">
+      <div><div style="height:26px;"></div><div class="sig-line">Miejscowość i data</div></div>
+      <div><div style="height:26px;"></div><div class="sig-line">Czytelny podpis Klienta</div></div>
+    </div>
+
+    <div class="page-foot">
+      <span>DOM RELACJI · Dokumentacja gabinetowa (RODO)</span>
+      <span>Zgody i oświadczenia (4/4)</span>
+    </div>
+  </section>
+</body>
+</html>
