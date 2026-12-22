@@ -232,6 +232,10 @@ body {
   color: #0B0B0D;
   font-weight: 600;
 }
+@media (max-width: 480px) {
+  .lang-btn { padding: 5px 8px; font-size: 10.5px; }
+  .brand-txt { font-size: 16px; letter-spacing: 0.16em; }
+}
 
 .btn-gold-outline {
   text-decoration: none;
@@ -1152,17 +1156,13 @@ section.band {
   text-decoration: none;
 }
 
-/* Founding Edition Callout Band */
-.founding-band {
+/* Personal Invitation Banner with Office Address */
+.invite-banner-band {
   padding: 40px 0;
   border-bottom: 1px solid var(--border);
   background: linear-gradient(180deg, rgba(197, 164, 126, 0.06), rgba(11, 11, 13, 0));
 }
-body.no-founding .founding-band,
-body.no-founding .tier-founding {
-  display: none !important;
-}
-.founding-box {
+.invite-banner-box {
   border: 1px solid var(--gold-soft);
   background: linear-gradient(135deg, rgba(197, 164, 126, 0.09) 0%, var(--surface) 62%);
   padding: 32px 38px;
@@ -1172,9 +1172,9 @@ body.no-founding .tier-founding {
   align-items: center;
 }
 @media (max-width: 860px) {
-  .founding-box { grid-template-columns: 1fr; padding: 26px 22px; gap: 22px; }
+  .invite-banner-box { grid-template-columns: 1fr; padding: 26px 22px; gap: 22px; }
 }
-.founding-pill {
+.invite-banner-pill {
   display: inline-block;
   font-size: 10px;
   letter-spacing: 0.22em;
@@ -1185,19 +1185,42 @@ body.no-founding .tier-founding {
   padding: 5px 12px;
   margin-bottom: 12px;
 }
-.founding-title {
+.invite-banner-title {
   font-family: var(--serif);
   font-size: clamp(26px, 2.8vw, 34px);
   font-weight: 400;
   line-height: 1.15;
   margin-bottom: 8px;
 }
-.founding-title em { font-style: italic; color: var(--gold); }
-.founding-desc {
+.invite-banner-title em { font-style: italic; color: var(--gold); }
+.invite-banner-desc {
   color: var(--ink-muted);
   font-size: 14.5px;
   max-width: 720px;
 }
+.invite-banner-desc strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+.invite-banner-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+@media (max-width: 860px) {
+  .invite-banner-actions { align-items: flex-start; }
+}
+.invite-banner-phone {
+  font-family: var(--serif);
+  font-size: 20px;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+.invite-banner-phone:hover { color: var(--gold-bright); }
 
 /* Two-Track Audience Section (#dla-kogo) */
 .audience-grid {

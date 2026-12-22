@@ -9,7 +9,6 @@
     phoneDisplay: '+48 664 411 496',
     phoneHref: 'tel:+48664411496',
     phoneHours: '10:00–18:00',
-    foundingEdition: true, // true = pokazuje blok „Edycja Założycielska”; zmień na false po zebraniu pierwszych 40–60 osób
     surveyEnabled: true    // true = udostępnia przełącznik „Ankieta wstępna (3 kroki)” obok szybkiego formularza
   };
 
@@ -28,26 +27,26 @@
       nav_apply: 'Kontakt',
       nav_btn: 'Umów rozmowę',
 
-      hero_coords_l: '54°31\'N 18°32\'E · GDYNIA · SOPOT · GDAŃSK',
-      hero_coords_r: 'SPOTKANIA PO UMÓWIENIU · PL / RU',
+      hero_coords_l: 'UL. CHWARZNIEŃSKA 136–138 · GDYNIA · TRÓJMIASTO',
+      hero_coords_r: 'SPOTKANIA PO UMÓWIENIU · PL / DE / RU',
       hero_eye: 'PRYWATNA PRAKTYKA DOBORU PARTNERSKIEGO',
       hero_title: 'Prywatny salon <em>świadomego</em> doboru.',
-      hero_lead: 'Prywatne biuro matrymonialne w Trójmieście prowadzone osobiście przez psycholożkę i seksuologa klinicznego. Zamiast aplikacji randkowych — spokojna rozmowa, rzetelna analiza potrzeb relacyjnych i dyskretny dobór osób, z którymi naprawdę jest o czym budować przyszłość.',
+      hero_lead: 'Prywatne biuro matrymonialne w Trójmieście prowadzone osobiście przez psychologa i seksuologa klinicznego. Zamiast aplikacji randkowych — spokojna rozmowa, rzetelna analiza potrzeb relacyjnych i dyskretny dobór osób, z którymi naprawdę jest o czym budować przyszłość.',
       hero_cta: 'Umów poufną konsultację',
       hero_secondary: 'Zobacz 6 etapów',
 
-      tr_1_l: 'Lokalizacja',
-      tr_1_v: 'Gdynia · Sopot · Gdańsk',
+      tr_1_l: 'Gabinet · Gdynia',
+      tr_1_v: 'ul. Chwarznieńska 136–138',
       tr_2_l: 'Prowadzenie procesu',
-      tr_2_v: 'Psycholożka &amp; Seksuolog',
+      tr_2_v: 'Psycholog &amp; Seksuolog',
       tr_3_l: 'Standard prywatności',
       tr_3_v: 'Zero publicznych profili',
       tr_4_l: 'Telefon · 10:00–18:00',
 
-      fe_pill: 'PIERWSZY NABÓR · TRÓJMIASTO',
-      fe_title: 'Tworzymy pierwszą, kameralną bazę <em>40–60 osób</em>.',
-      fe_desc: 'Na starcie zapraszamy pierwsze osoby z Trójmiasta do wpisu na warunkach założycielskich. Zasady współpracy oraz ewentualną opłatę za wstępną rozmowę i analizę omawiamy wprost jeszcze przed spotkaniem.',
-      fe_cta: 'Umów pierwszą rozmowę',
+      pi_pill: 'ZAPROSZENIE OSOBISTE · GDYNIA',
+      pi_title: 'Zapraszam osobiście na pierwszą <em>rozmowę przy kawie</em>.',
+      pi_desc: 'Każdą współpracę zaczynam od spokojnego spotkania w cztery oczy — bez pośpiechu i bez zobowiązań. Zapraszam osobiście do gabinetu w Gdyni przy <strong>ul. Chwarznieńskiej 136–138</strong> (lub na rozmowę online, jeśli tak Ci wygodniej).',
+      pi_cta: 'Umów pierwszą wizytę',
 
       diff_eye: '01 / PODEJŚCIE',
       diff_title: 'Dlaczego <em>psychologia relacji</em> zmienia wszystko.',
@@ -69,7 +68,7 @@
 
       c3_tag: 'DOM RELACJI · PRACA PSYCHOLOGA',
       c3_h: 'Świadomy dobór',
-      c3_p: 'Każde spotkanie poprzedza osobista rozmowa i analiza relacyjna prowadzona przez psycholożkę i seksuologa klinicznego.',
+      c3_p: 'Każde spotkanie poprzedza osobista rozmowa i analiza relacyjna prowadzona przez psychologa i seksuologa klinicznego.',
       c3_l1: 'Zero publicznych profili — pełna dyskrecja',
       c3_l2: 'Analiza więzi, wartości i zgodności intymnej',
       c3_l3: 'Organizacja spotkań i rozmowa po każdej randce',
@@ -127,7 +126,7 @@
       s1_t: 'Konsultacja wstępna (Trójmiasto lub online)',
       s1_d: 'Spokojna rozmowa kwalifikacyjna w gabinecie lub online. Poznajemy Twoje cele, omawiamy gotowość do procesu i przedstawiamy indywidualną propozycję współpracy.',
       s2_t: 'Pogłębiony wywiad i profilowanie psychologiczne',
-      s2_d: 'Szczegółowa diagnoza relacyjna prowadzona przez psycholożkę i seksuologa: 5 modułów rozmowy o gotowości, modelu związku, wartościach, komunikacji i sferze intymnej.',
+      s2_d: 'Szczegółowa diagnoza relacyjna prowadzona przez psychologa i seksuologa: 5 modułów rozmowy o gotowości, modelu związku, wartościach, komunikacji i sferze intymnej.',
       s3_t: 'Indywidualny profil relacyjny',
       s3_d: 'Synteza wywiadu w precyzyjną mapę kompatybilności — oddzielenie realnych fundamentów bezpiecznego związku od powierzchownych wyobrażeń.',
       s4_t: 'Poufny, wyselekcjonowany dobór kandydatów',
@@ -149,15 +148,16 @@
 
       tie_eye: '05 / FORMY WSPÓŁPRACY',
       tie_title: 'Jak możemy <em>współpracować</em>.',
-      tie_sub: 'Szczegóły i wycenę omawiamy indywidualnie po pierwszej rozmowie. Teraz trwa pierwszy nabór do bazy w Trójmieście.',
+      tie_sub: 'Zaczynamy od Pakietu Wstępnego i osobistej rozmowy. Szczegóły oraz wycenę dalszej opieki ustalamy indywidualnie po poznaniu Twoich potrzeb.',
 
       t1_k: '01 / NA START',
-      t1_n: 'Baza Założycielska',
-      t1_s: 'Dla pierwszych 40–60 osób dołączających do bazy w Trójmieście.',
-      t1_l1: 'Osobista rozmowa zapoznawcza i weryfikacja',
-      t1_l2: 'Poufny wpis do bazy — nic nie trafia do sieci',
-      t1_l3: 'Pierwszeństwo przy rozpoczynaniu pierwszych parowań',
-      t1_p: 'Warunki założycielskie (bezpłatnie lub z opłatą za wstępną analizę — do ustalenia przed spotkaniem)',
+      t1_n: 'Pakiet Wstępny',
+      t1_s: 'Pierwsza wizyta, spokojne wprowadzenie w usługę i założenie Twojego poufnego profilu w bazie.',
+      t1_l1: 'Pierwsze spotkanie osobiste z psychologiem w gabinecie w Gdyni (ul. Chwarznieńska 136–138) lub online',
+      t1_l2: 'Omówienie całego procesu doboru, zasad dyskrecji i odpowiedź na wszystkie pytania',
+      t1_l3: 'Rozmowa o Twoich oczekiwaniach i założenie poufnego profilu w zamkniętej bazie biura',
+      t1_l4: 'Wspólny dobór dalszej formy współpracy (Opieka Aktywna lub VIP) — bez żadnej presji',
+      t1_p: 'Jednorazowa opłata za wizytę wstępną i założenie profilu — podawana przed spotkaniem',
 
       t2_k: '02 / PÓŁROCZNA OPIEKA',
       t2_n: 'Opieka Aktywna',
@@ -188,19 +188,19 @@
       ex3_h: 'Kameralne spotkania o relacjach',
       ex3_p: 'Praktyczne warsztaty w małym gronie o stawianiu granic, zaufaniu i spokojnej rozmowie na początku znajomości.',
 
-      founder_note: 'mgr Lucyna Grochowska · Psycholożka, Seksuolog kliniczny · Gdynia',
+      founder_note: 'mgr Lucyna Grochowska · Psycholog, Seksuolog kliniczny · Gdynia',
       f_eye: '06 / PROWADZĄCA PROCES',
       f_name: 'mgr Lucyna <em>Grochowska</em>',
-      f_bio: 'Psycholożka z 8-letnim doświadczeniem klinicznym, psychotraumatolog, psychoterapeutka oraz seksuolog kliniczny (w trakcie certyfikacji). Konsultacje prowadzi osobiście w języku polskim i rosyjskim, pracując pod stałą superwizją.',
+      f_bio: 'Psycholog z 8-letnim doświadczeniem klinicznym, psychotraumatolog, psychoterapeutka oraz seksuolog kliniczny (w trakcie certyfikacji). Konsultacje prowadzi osobiście w języku polskim, niemieckim i rosyjskim, pracując pod stałą superwizją.',
 
       cb1_l: 'Praktyka psychologiczna',
-      cb1_v: 'Psycholożka · 8 lat doświadczenia klinicznego',
+      cb1_v: 'Psycholog · 8 lat doświadczenia klinicznego',
       cb2_l: 'Bliskość i intymność',
       cb2_v: 'Seksuolog kliniczny (w trakcie certyfikacji)',
       cb3_l: 'Doświadczenie i relacje',
       cb3_v: 'Psychotraumatolog · Psychoterapeutka (w trakcie certyfikacji)',
       cb4_l: 'Standardy pracy',
-      cb4_v: 'Stała superwizja · Konsultacje PL i RU',
+      cb4_v: 'Stała superwizja · Konsultacje PL, DE i RU',
 
       eth_h: 'Jasna granica: biuro a gabinet psychoterapii',
       eth_p: 'Nie łączymy ról: osoby korzystające z biura matrymonialnego nie są jednocześnie pacjentami psychoterapii u mgr Lucyny Grochowskiej, a obecni pacjenci gabinetu terapeutycznego nie są wpisywani do bazy biura. Usługa polega na psychologicznym doborze partnera i nie stanowi psychoterapii.',
@@ -210,8 +210,8 @@
       disc_title: 'Zero publicznych baz',
       disc_body: 'Twoja historia, zawód i wizerunek pozostają wyłącznie do wiadomości mgr Lucyny Grochowskiej. Wewnętrzne notatki psychologa nigdy nie są udostępniane kandydatom.',
 
-      q1_q: 'Jak wygląda kwestia opłaty za wpis i pakiety?',
-      q1_a: 'Na etapie tworzenia pierwszej bazy w Trójmieście zapraszamy na warunkach założycielskich — zasady oraz ewentualną opłatę za wstępną rozmowę i analizę potwierdzamy przed spotkaniem. Wycena pakietów Opieki Aktywnej i VIP ustalana jest indywidualnie po konsultacji wstępnej.',
+      q1_q: 'Jak wyglądają warunki współpracy i pierwsza wizyta?',
+      q1_a: 'Zaczynamy od Pakietu Wstępnego — pierwszej rozmowy w gabinecie przy ul. Chwarznieńskiej 136–138 w Gdyni lub online, wprowadzenia w cały proces i założenia poufnego profilu. Jednorazową opłatę za wizytę wstępną podajemy przed spotkaniem, a wycenę Opieki Aktywnej i VIP ustalamy indywidualnie po poznaniu Twoich oczekiwań.',
       q2_q: 'Kto ma dostęp do moich danych i zdjęć?',
       q2_a: 'Wyłącznie mgr Lucyna Grochowska. Żadne dane kontaktowe (nazwisko, telefon, adres) ani zdjęcia nie trafiają do internetu. Ograniczony opis i wizerunek pokazujemy wyłącznie zweryfikowanym kandydatom — zawsze za Twoją zgodą.',
       q3_q: 'Czy seniorzy poradzą sobie bez komputera?',
@@ -236,17 +236,18 @@
       fn_phone: 'Telefon lub komunikator',
       fn_email: 'Adres e-mail',
       fn_venue: 'Preferowane miejsce konsultacji',
-      fn_v1: 'Gdynia — spotkanie osobiste',
+      fn_v1: 'Gdynia, ul. Chwarznieńska 136–138 — spotkanie osobiste',
       fn_v2: 'Sopot / Gdańsk — do uzgodnienia',
       fn_v3: 'Konsultacja online (wideo)',
       fn_lang: 'Preferowany język rozmowy',
       fn_l_pl: 'Język polski (PL)',
+      fn_l_de: 'Język niemiecki (DE)',
       fn_l_ru: 'Język rosyjski (RU)',
       fn_notes: 'Kilka słów o Twoich oczekiwaniach',
       fn_notes_p: 'Czego szukasz na obecnym etapie życia?',
       fn_rodo_pre: 'Wyrażam zgodę na kontakt w sprawie konsultacji wstępnej i zapoznałem/am się z ',
       fn_rodo_link: 'Polityką Prywatności',
-      inv_val: 'Warunki współpracy i ewentualna opłata za wstępną analizę potwierdzane są indywidualnie · Pełna poufność',
+      inv_val: 'Jednorazowa opłata za Pakiet Wstępny podawana przed spotkaniem · Pełna poufność',
       fn_submit: 'Wyślij zgłoszenie',
       fn_sending: 'Wysyłanie zgłoszenia...',
       fn_ok_live: 'Dziękujemy. Twoje poufne zgłoszenie zostało wysłane bezpośrednio do mgr Lucyny Grochowskiej. Odezwiemy się w ciągu 48 godzin.',
@@ -299,7 +300,7 @@
       sv_next: 'Dalej →',
       sv_submit: 'Wyślij ankietę wstępną',
 
-      foot_loc: 'Trójmiasto (Gdynia · Sopot · Gdańsk)',
+      foot_loc: 'ul. Chwarznieńska 136–138, Gdynia · Trójmiasto',
       foot_privacy: 'Polityka Prywatności',
       foot_top: 'Powrót na górę ↑',
 
@@ -322,7 +323,319 @@
       pol_5_h: '5. Okres przechowywania i Twoje prawa',
       pol_5_p: 'Dane przetwarzane na podstawie zgody przechowujemy do momentu jej wycofania lub zakończenia realizacji umowy, a po tym czasie wyłącznie przez okres wymagany przepisami prawa (np. podatkowego). Przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia („prawo do bycia zapomnianym”), ograniczenia przetwarzania, przenoszenia danych, cofnięcia zgody w dowolnym momencie oraz wniesienia skargi do Prezesa UODO.',
       pol_6_h: '6. Dobrowolność podania danych i pliki techniczne',
-      pol_6_p: 'Podanie danych jest dobrowolne, lecz niezbędne do przeprowadzenia wywiadu dopasowującego oraz świadczenia usług biura matrymonialnego. Strona nie stosuje reklamowych plików cookie ani skryptów śledzących; lokalna pamięć przeglądarki (localStorage) służy wyłącznie do zapamiętania wybranego języka (PL / RU).'
+      pol_6_p: 'Podanie danych jest dobrowolne, lecz niezbędne do przeprowadzenia wywiadu dopasowującego oraz świadczenia usług biura matrymonialnego. Strona nie stosuje reklamowych plików cookie ani skryptów śledzących; lokalna pamięć przeglądarki (localStorage) służy wyłącznie do zapamiętania wybranego języka (PL / DE / RU).'
+    },
+    de: {
+      page_title: 'DOM RELACJI — Privater Salon für psychologische Partnervermittlung · Dreistadt',
+      privacy_page_title: 'Datenschutzerklärung & Vertraulichkeit — DOM RELACJI · Dreistadt',
+      preloader_sub: 'PRIVATER SALON FÜR PARTNERWAHL · DREISTADT',
+
+      nav_audience: 'Für wen',
+      nav_method: 'Methodik',
+      nav_stages: '6 Schritte',
+      nav_tiers: 'Zusammenarbeit',
+      nav_founder: 'Gründerin',
+      nav_faq: 'FAQ',
+      nav_apply: 'Kontakt',
+      nav_btn: 'Gespräch vereinbaren',
+
+      hero_coords_l: 'UL. CHWARZNIEŃSKA 136–138 · GDYNIA · DREISTADT',
+      hero_coords_r: 'NACH TERMINVEREINBARUNG · PL / DE / RU',
+      hero_eye: 'PRIVATE PRAXIS FÜR PARTNERVERMITTLUNG',
+      hero_title: 'Privater Salon für <em>bewusste</em> Partnerwahl.',
+      hero_lead: 'Private Partnervermittlung in der Dreistadt, persönlich geleitet von einer Psychologin und klinischen Sexologin. Statt Dating-Apps: ein ruhiges Gespräch, fundierte Analyse Ihrer Beziehungsbedürfnisse und diskrete Auswahl von Menschen, mit denen sich Zukunft wirklich lohnt.',
+      hero_cta: 'Vertrauliche Beratung buchen',
+      hero_secondary: 'Die 6 Schritte ansehen',
+
+      tr_1_l: 'Praxis · Gdynia',
+      tr_1_v: 'ul. Chwarznieńska 136–138',
+      tr_2_l: 'Begleitung',
+      tr_2_v: 'Psychologin &amp; Sexologin',
+      tr_3_l: 'Diskretion',
+      tr_3_v: 'Keine öffentlichen Profile',
+      tr_4_l: 'Telefon · 10:00–18:00',
+
+      pi_pill: 'PERSÖNLICHE EINLADUNG · GDYNIA',
+      pi_title: 'Ich lade Sie persönlich zu einem ersten <em>Gespräch bei Kaffee</em> ein.',
+      pi_desc: 'Jede Zusammenarbeit beginnt mit einem ruhigen Gespräch unter vier Augen — ohne Eile und ohne Verpflichtung. Ich empfange Sie persönlich in meiner Praxis in Gdynia, <strong>ul. Chwarznieńska 136–138</strong> (oder online, ganz wie es Ihnen angenehmer ist).',
+      pi_cta: 'Ersttermin vereinbaren',
+
+      diff_eye: '01 / ANSATZ',
+      diff_title: 'Warum <em>Beziehungspsychologie</em> den Unterschied macht.',
+      diff_sub: 'Wenn Sie wissen, was Sie vom Leben erwarten, suchen Sie keine Zufallsbekanntschaften — sondern Ruhe, Diskretion und echte Passung.',
+
+      c1_tag: 'DATING-APPS',
+      c1_h: 'Zufall und fehlende Privatsphäre',
+      c1_p: 'Öffentliche Fotos, oberflächliche Algorithmen und keinerlei Prüfung von Absichten oder emotionaler Reife.',
+      c1_l1: 'Keine Privatsphäre im beruflichen Umfeld',
+      c1_l2: 'Erschöpfung durch unverbindliche Chats',
+      c1_l3: 'Keine Analyse echter Beziehungsbedürfnisse',
+
+      c2_tag: 'KLASSISCHE AGENTUREN',
+      c2_h: 'Kriterien aus dem Fragebogen',
+      c2_p: 'Traditionelle Vermittler gleichen Alter, Bildung und Aussehen ab — selten schauen sie tiefer als die Angaben auf dem Papier.',
+      c2_l1: 'Keine psychologische Ausbildung',
+      c2_l2: 'Intime Bedürfnisse und Grenzen werden ausgeklammert',
+      c2_l3: 'Wiederkehrende Enttäuschungen trotz „guter Eckdaten“',
+
+      c3_tag: 'DOM RELACJI · PSYCHOLOGISCHE ARBEIT',
+      c3_h: 'Bewusste Auswahl',
+      c3_p: 'Jedem Kennenlernen geht ein persönliches Gespräch und eine Beziehungsanalyse durch die Psychologin und klinische Sexologin voraus.',
+      c3_l1: 'Keine öffentlichen Profile — volle Diskretion',
+      c3_l2: 'Analyse von Bindung, Werten und intimer Harmonie',
+      c3_l3: 'Organisation der Treffen und Nachbesprechung jedes Dates',
+
+      aud_eye: '02 / FÜR WEN DOM RELACJI DA IST',
+      aud_title: 'Für Menschen 40+ und <em>Senioren 60+</em>.',
+      aud_sub: 'Zwischen Beruf und Alltag sucht man anders nach Nähe als in einem ruhigeren Lebensabschnitt. Wir passen Tempo und Kontaktform an Sie an.',
+
+      aud1_tag: '35–55+ · BERUFSTÄTIGE',
+      aud1_title: 'Für Menschen, die <em>Zeit</em> und Klarheit schätzen.',
+      aud1_lead: 'Für beruflich gefestigte Menschen, die ihre Abende nicht mit Dating-Apps und zufälligen Gesprächen verbringen möchten.',
+      aud1_l1: 'Zeitersparnis — Sie treffen nur Menschen, mit denen sich ein Gespräch wirklich lohnt',
+      aud1_l2: 'Begleitung heraus aus wiederkehrenden Mustern nach Scheidung oder langer Trennung',
+      aud1_l3: 'Volle Diskretion — nichts erscheint im Internet oder im beruflichen Umfeld',
+      aud1_l4: 'Einbezug von Lebensstil, Kindern, Werten und intimer Ebene',
+      aud1_foot: 'Am bequemsten: kurze Nachricht oder kurzer Vorabfragebogen unten',
+
+      aud2_tag: '60+ · SENIOREN',
+      aud2_title: 'Nähe in einem <em>reifen</em> Lebensabschnitt.',
+      aud2_lead: 'Für Menschen, die gute Gesellschaft für Spaziergänge, Ausflüge und den Alltag suchen — ohne Internet, ohne Hektik und mit der Sicherheit, dass wir jede Person persönlich kennen.',
+      aud2_l1: 'Ohne Computer und Formulare — ein Anruf und ein Treffen bei Kaffee in Gdynia genügen',
+      aud2_l2: 'Sicherheit — Sie begegnen ausschließlich realen, persönlich geprüften Menschen',
+      aud2_l3: 'Voller Respekt für Gesundheit, Gewohnheiten und erwachsene Kinder',
+      aud2_l4: 'Auch im LAT-Modell (getrennte Wohnungen bei voller Exklusivität)',
+      aud2_foot: 'Am bequemsten: direkter Anruf unter +48 664 411 496 (10:00–18:00)',
+
+      met_eye: '03 / DIAGNOSTISCHES GESPRÄCH',
+      met_title: 'Worüber wir im <em>Interview</em> sprechen.',
+      met_lead: 'Ein Fragebogen reicht nicht aus, um zwei Menschen für Jahre zusammenzubringen. Mit jedem Kandidaten führen wir ein persönliches, ruhiges Gespräch in fünf Bereichen — so trennen wir Wunschlisten von dem, was im Alltag wirklich trägt.',
+
+      dim_1_t: 'Beziehungsgeschichte und Bereitschaft',
+      dim_1_tag: 'MODUL I · BEREITSCHAFT FÜR EINE BEZIEHUNG',
+      dim_1_d: 'Wir prüfen, ob frühere Kapitel wirklich abgeschlossen sind und ob Sie einen ebenbürtigen Partner suchen — nicht bloß ein „Pflaster“ gegen Einsamkeit oder eine Betreuung.',
+
+      dim_2_t: 'Alltag und Beziehungsmodell (inkl. LAT)',
+      dim_2_tag: 'MODUL II · NÄHE VS. AUTONOMIE',
+      dim_2_d: 'Wir sprechen darüber, wie Sie sich ein gewöhnliches Wochenende zu zweit vorstellen: ob Sie zusammenziehen möchten oder das Modell LAT (getrennte Wohnungen und Exklusivität) bevorzugen.',
+
+      dim_3_t: 'Wertesystem und Finanzen',
+      dim_3_tag: 'MODUL III · LEBENSFUNDAMENTE',
+      dim_3_d: 'Wir klären nicht verhandelbare Themen: Weltanschauung, Haltung zum Glauben, Umgang mit Finanzen sowie wirtschaftliche Unabhängigkeit bei erwachsenen Kindern.',
+
+      dim_4_t: 'Kommunikation und Bindungsstil',
+      dim_4_tag: 'MODUL IV · EMOTIONALE REIFE',
+      dim_4_d: 'Wir betrachten Ihren Bindungsstil (ängstlich, vermeidend, sicher), Reaktionen auf Spannung und die Art, schwierige Gespräche zu führen.',
+
+      dim_5_t: 'Realistische Erwartungen und Intimität',
+      dim_5_tag: 'MODUL V · KLINISCHE SEXOLOGIE',
+      dim_5_d: 'Wir trennen reale Bedürfnisse von der Suche nach einem „fehlerfreien Ideal“ — und beziehen Temperament sowie Harmonie im intimen Bereich mit vollem Takt ein.',
+
+      st_eye: '04 / ABLAUF DER ZUSAMMENARBEIT',
+      st_title: 'Sechs Schritte vom Gespräch zum <em>Treffen</em>.',
+      st_sub: 'Klicken Sie auf einen Schritt, um zu sehen, wie unsere Arbeit abläuft.',
+
+      s1_t: 'Erstgespräch (Dreistadt oder online)',
+      s1_d: 'Ein ruhiges Kennenlerngespräch in der Praxis oder online. Wir lernen Ihre Ziele kennen, klären die Bereitschaft für den Prozess und besprechen den passenden Rahmen.',
+      s2_t: 'Tiefgehendes Interview und psychologisches Profil',
+      s2_d: 'Detaillierte Beziehungsdiagnostik durch die Psychologin und Sexologin: 5 Module zu Bereitschaft, Beziehungsmodell, Werten, Kommunikation und Intimität.',
+      s3_t: 'Individuelles Beziehungsprofil',
+      s3_d: 'Verdichtung des Interviews zu einer präzisen Kompatibilitätskarte — Trennung tragfähiger Grundlagen von flüchtigen Vorstellungen.',
+      s4_t: 'Vertrauliche, handverlesene Vorauswahl',
+      s4_d: 'Persönliche Auswahl ausschließlich unter psychologisch geprüften Personen. Keine öffentlichen Profile, keine Zufallsvorschläge.',
+      s5_t: 'Diskret arrangiertes Treffen in der Dreistadt',
+      s5_d: 'Organisation des ersten Treffens an einem ruhigen, stilvollen Ort in Gdynia, Sopot oder Danzig — mit voller Wahrung der Privatsphäre beider Seiten.',
+      s6_t: 'Nachgespräch und weitere Feinabstimmung',
+      s6_d: 'Ein ruhiges, sachliches Gespräch nach dem Date. Ihre Eindrücke helfen, die nächsten Vorschläge noch passender auszuwählen.',
+
+      s1_short: 'Erstgespräch',
+      s2_short: 'Interview & Profil',
+      s3_short: 'Beziehungsprofil',
+      s4_short: 'Vertrauliche Auswahl',
+      s5_short: 'Arrangiertes Treffen',
+      s6_short: 'Nachgespräch',
+
+      inter_quote: '„Eine gute Beziehung beginnt nicht mit einer Liste idealer Eigenschaften, sondern mit einem Gespräch, in dem niemand etwas vorspielen muss.“',
+      inter_loc: 'DOM RELACJI · GDYNIA · SOPOT · DANZIG',
+
+      tie_eye: '05 / FORMEN DER ZUSAMMENARBEIT',
+      tie_title: 'Wie wir <em>zusammenarbeiten</em> können.',
+      tie_sub: 'Wir beginnen mit dem Einstiegspaket und einem persönlichen Gespräch. Umfang und Honorar der weiteren Begleitung vereinbaren wir individuell.',
+
+      t1_k: '01 / ZUM START',
+      t1_n: 'Einstiegspaket',
+      t1_s: 'Erstgespräch, verständliche Einführung in unsere Arbeitsweise und Anlage Ihres vertraulichen Profils.',
+      t1_l1: 'Persönliches Erstgespräch mit der Psychologin in der Praxis in Gdynia (ul. Chwarznieńska 136–138) oder online',
+      t1_l2: 'Vorstellung des gesamten Vermittlungsprozesses, der Diskretionsregeln und Antworten auf alle Fragen',
+      t1_l3: 'Gespräch über Ihre Erwartungen und Anlage Ihres vertraulichen Profils in der geschlossenen Kartei',
+      t1_l4: 'Gemeinsame Wahl der weiteren Zusammenarbeit (Aktive Begleitung oder VIP) — ohne Druck',
+      t1_p: 'Einmalige Gebühr für das Erstgespräch und die Profilanlage — transparent vor dem Termin mitgeteilt',
+
+      t2_k: '02 / 6-MONATS-BEGLEITUNG',
+      t2_n: 'Aktive Begleitung',
+      t2_s: 'Vollständiger psychologischer Vermittlungsprozess über 6 Monate.',
+      t2_l1: 'Tiefgehendes Interview und individuelles Beziehungsprofil',
+      t2_l2: '3–5 sorgfältig ausgewählte Vorschläge',
+      t2_l3: 'Diskrete Organisation des ersten Kontakts und Treffens',
+      t2_p: 'Individuelles Honorar nach dem Erstgespräch',
+
+      t3_k: '03 / INDIVIDUELLE BETREUUNG',
+      t3_n: 'VIP-Begleitung',
+      t3_s: 'Individuelle, priorisierte Suche ausschließlich nach Ihrem Profil.',
+      t3_l1: 'Priorisierte Auswahl und aktive, diskrete Suche auch außerhalb der bestehenden Kartei',
+      t3_l2: 'Passende Vorschläge ohne starre Obergrenze während der Zusammenarbeit',
+      t3_l3: 'Vorbereitungsgespräche vor den Treffen und Nachbesprechung nach jedem Date',
+      t3_p: 'Individuelles Honorar nach dem Erstgespräch',
+      t_cta: 'Termin anfragen',
+
+      ext_title: 'Auftreten &amp; <em>Workshops</em>',
+      ext_kicker: 'ZUSÄTZLICHE OPTIONEN',
+      ex1_k: 'AUFTRITT',
+      ex1_h: 'Porträt-Shooting',
+      ex1_p: 'Natürliche, aktuelle Fotos in entspannter Atmosphäre — ganz ohne gestellte Posen.',
+      ex2_k: 'STIL',
+      ex2_h: 'Stilberatung',
+      ex2_p: 'Diskrete Unterstützung bei der Auswahl der Garderobe für die ersten Treffen — damit Sie sich wohl und authentisch fühlen.',
+      ex3_k: 'KOMMUNIKATION',
+      ex3_h: 'Kleine Runden über Beziehungen',
+      ex3_p: 'Praxisnahe Workshops in kleinem Kreis zu Grenzen, Vertrauen und ruhigem Gespräch zu Beginn einer Bekanntschaft.',
+
+      founder_note: 'Mag. Lucyna Grochowska · Psychologin, klinische Sexologin · Gdynia',
+      f_eye: '06 / LEITUNG',
+      f_name: 'Mag. Lucyna <em>Grochowska</em>',
+      f_bio: 'Psychologin mit 8 Jahren klinischer Erfahrung, Psychotraumatologin, Psychotherapeutin und klinische Sexologin (in Zertifizierung). Sie führt alle Gespräche persönlich auf Polnisch, Deutsch und Russisch unter laufender Supervision.',
+
+      cb1_l: 'Psychologische Praxis',
+      cb1_v: 'Psychologin · 8 Jahre klinische Erfahrung',
+      cb2_l: 'Nähe &amp; Intimität',
+      cb2_v: 'Klinische Sexologin (in Zertifizierung)',
+      cb3_l: 'Erfahrung &amp; Beziehungen',
+      cb3_v: 'Psychotraumatologin · Psychotherapeutin (in Zertifizierung)',
+      cb4_l: 'Arbeitsstandard',
+      cb4_v: 'Laufende Supervision · Beratung PL, DE &amp; RU',
+
+      eth_h: 'Klare Trennung: Vermittlung und Psychotherapie',
+      eth_p: 'Wir vermischen keine Rollen: Klienten der Partnervermittlung sind nicht gleichzeitig Psychotherapiepatienten bei Mag. Lucyna Grochowska, und aktuelle Therapiepatienten werden nicht in die Vermittlungskartei aufgenommen. Die Leistung besteht in psychologischer Partnerwahl und stellt keine Psychotherapie dar.',
+
+      faq_eye: '07 / PRIVATSPHÄRE &amp; FRAGEN',
+      faq_title: 'Die wichtigsten <em>Punkte</em>.',
+      disc_title: 'Keine öffentlichen Datenbanken',
+      disc_body: 'Ihre Geschichte, Ihr Beruf und Ihr Bild bleiben ausschließlich bei Mag. Lucyna Grochowska. Interne Notizen der Psychologin werden niemals an Kandidaten weitergegeben.',
+
+      q1_q: 'Wie laufen Ersttermin und Konditionen ab?',
+      q1_a: 'Wir beginnen mit dem Einstiegspaket — dem ersten Gespräch in der Praxis in der ul. Chwarznieńska 136–138 in Gdynia oder online, einer Einführung in den gesamten Ablauf und der Anlage Ihres vertraulichen Profils. Die einmalige Gebühr teilen wir vorab mit; die Konditionen der Aktiven Begleitung und VIP-Begleitung legen wir individuell fest.',
+      q2_q: 'Wer hat Zugriff auf meine Daten und Fotos?',
+      q2_a: 'Ausschließlich Mag. Lucyna Grochowska. Kontaktdaten (Name, Telefon, Adresse) und Fotos gelangen niemals ins Internet. Eine eingeschränkte Beschreibung und Bilder zeigen wir nur persönlich geprüften Kandidaten — stets nur mit Ihrer Zustimmung.',
+      q3_q: 'Kommen Senioren auch ohne Computer zurecht?',
+      q3_a: 'Ja. Es muss weder ein Konto erstellt noch ein Online-Formular ausgefüllt werden. Ein Anruf unter +48 664 411 496 (10:00–18:00) genügt für ein ruhiges Gespräch bei Kaffee in der Praxis in Gdynia.',
+      q4_q: 'Worin liegt der Unterschied zur Therapie?',
+      q4_a: 'Ziel ist das treffende Kennenlernen eines passenden Partners auf Basis von Beziehungspsychologie und Sexologie — nicht eine Behandlung. Die Unterlagen von Vermittlung und Therapiepraxis sind vollständig getrennt.',
+      q5_q: 'Berücksichtigen Sie auch das Modell LAT (getrennte Wohnungen)?',
+      q5_a: 'Ja — in den Gruppen 40+ und 60+ schätzen viele eine exklusive, nahe Beziehung bei Erhalt der eigenen Wohnung und Unabhängigkeit. Wir fragen im Gespräch und im Vorabfragebogen stets nach dem gewünschten Modell.',
+
+      inv_eye: '08 / KONTAKT &amp; ANFRAGE',
+      inv_title: 'Sprechen wir <em>vertraulich</em>.',
+      inv_sub: 'Rufen Sie direkt an oder schreiben Sie uns online — wir melden uns persönlich innerhalb von 48 Stunden.',
+      dp_label: 'DIREKTER TELEFONKONTAKT',
+      dp_sub: 'Möchten Sie ein Treffen bei Kaffee ohne Formular vereinbaren?',
+      dp_hours: 'Erreichbar 10:00–18:00 Uhr',
+
+      tab_quick: 'Kurzkontakt',
+      tab_survey: 'Vorabfragebogen (3 Schritte)',
+
+      fn_name: 'Vor- und Nachname',
+      fn_name_p: 'Ihr Vor- und Nachname',
+      fn_phone: 'Telefon oder Messenger',
+      fn_email: 'E-Mail-Adresse',
+      fn_venue: 'Bevorzugter Ort des Gesprächs',
+      fn_v1: 'Gdynia, ul. Chwarznieńska 136–138 — vor Ort',
+      fn_v2: 'Sopot / Danzig — nach Absprache',
+      fn_v3: 'Online-Beratung (Video)',
+      fn_lang: 'Bevorzugte Gesprächssprache',
+      fn_l_pl: 'Polnisch (PL)',
+      fn_l_de: 'Deutsch (DE)',
+      fn_l_ru: 'Russisch (RU)',
+      fn_notes: 'Einige Worte zu Ihren Erwartungen',
+      fn_notes_p: 'Was wünschen Sie sich in Ihrer aktuellen Lebensphase?',
+      fn_rodo_pre: 'Ich stimme der Kontaktaufnahme zum Erstgespräch zu und habe die ',
+      fn_rodo_link: 'Datenschutzerklärung',
+      inv_val: 'Einmalige Gebühr für das Einstiegspaket wird vorab mitgeteilt · Volle Vertraulichkeit',
+      fn_submit: 'Anfrage senden',
+      fn_sending: 'Anfrage wird gesendet...',
+      fn_ok_live: 'Vielen Dank. Ihre vertrauliche Anfrage wurde direkt an Mag. Lucyna Grochowska übermittelt. Wir melden uns innerhalb von 48 Stunden.',
+      fn_ok_demo: 'Anfrage vorbereitet (Testmodus ohne hinterlegten Web3Forms-Schlüssel). Sie können auch direkt schreiben an: ',
+
+      sv_step_1_lbl: 'Schritt I / III · Basisdaten',
+      sv_step_2_lbl: 'Schritt II / III · Lebensstil & Beziehungsmodell',
+      sv_step_3_lbl: 'Schritt III / III · Wunschpartner & Einwilligungen',
+      sv_name: 'Vor- und Nachname',
+      sv_age: 'Alter',
+      sv_age_p: 'z. B. 48',
+      sv_city: 'Wohnort',
+      sv_city_p: 'Gdynia / Sopot / Danzig',
+      sv_job: 'Bildung / Beruf oder Ruhestand',
+      sv_job_p: 'z. B. Studium, Architekt / Ruhestand',
+      sv_marital: 'Familienstand',
+      sv_m_1: 'Ledig',
+      sv_m_2: 'Geschieden',
+      sv_m_3: 'Verwitwet',
+      sv_kids: 'Kinder (Alter, wohnen im Haushalt?)',
+      sv_kids_p: 'z. B. keine / erwachsener Sohn, eigener Haushalt',
+      sv_pkids: 'Einstellung zu Kindern des Partners',
+      sv_pk_1: 'Offen / akzeptiere ich',
+      sv_pk_2: 'Bevorzugt erwachsene Kinder',
+      sv_pk_3: 'Bevorzugt ohne Kinder',
+      sv_habits: 'Rauchen / Alkohol',
+      sv_h_1: 'Nichtraucher / gar nicht oder gelegentlich',
+      sv_h_2: 'Gelegentlich',
+      sv_h_3: 'Regelmäßig',
+      sv_pets: 'Einstellung zu Haustieren',
+      sv_p_1: 'Ich mag Tiere / habe ein Haustier',
+      sv_p_2: 'Neutral',
+      sv_p_3: 'Lieber ohne Tiere (z. B. Allergie)',
+      sv_activity: 'Aktivität und Mobilität (wichtig ab 60+)',
+      sv_activity_p: 'z. B. Spaziergänge, Reisen, voll mobil',
+      sv_model: 'Bevorzugtes Beziehungsmodell',
+      sv_mod_1: 'Flexibel — entwickelt sich gemeinsam',
+      sv_mod_2: 'Perspektivisch zusammenwohnen',
+      sv_mod_3: 'LAT — exklusiv, getrennte Wohnungen',
+      sv_health: 'Allgemeiner Gesundheitszustand / wichtige Hinweise (optional)',
+      sv_health_p: 'Optional — geschützt nach Art. 9 DSGVO',
+      sv_tage: 'Gewünschtes Alter des Partners',
+      sv_tage_p: 'z. B. 42–55 Jahre',
+      sv_dist: 'Max. Entfernung / Umzugsbereitschaft',
+      sv_dist_p: 'z. B. nur Dreistadt / bis 100 km',
+      sv_extra: 'Was erwarten Sie sich am meisten von einer Beziehung?',
+      sv_rodo_art9: 'Ich willige ausdrücklich in die Verarbeitung meiner freiwillig angegebenen besonderen Kategorien personenbezogener Daten (Art. 9 Abs. 2 lit. a DSGVO) ausschließlich zum Zweck der Passungsanalyse und Partnervermittlung ein.',
+      sv_err: 'Bitte füllen Sie die Pflichtfelder aus und bestätigen Sie die Einwilligungen.',
+      sv_prev: '← Zurück',
+      sv_next: 'Weiter →',
+      sv_submit: 'Fragebogen senden',
+
+      foot_loc: 'ul. Chwarznieńska 136–138, Gdynia · Dreistadt',
+      foot_privacy: 'Datenschutzerklärung',
+      foot_top: 'Nach oben ↑',
+
+      // Datenschutzerklärung
+      pol_back: '← Zurück zur Startseite',
+      pol_eye: 'RECHTLICHER HINWEIS · DSGVO / RODO',
+      pol_h1: 'Datenschutz <em>und</em> Vertraulichkeit.',
+      pol_intro: 'Der Schutz personenbezogener Daten und volle Diskretion bilden das Fundament von Dom Relacji. Nachfolgend erläutern wir transparent die Verarbeitung von Informationen aus Anfragen, Vorabfragebögen und dem Vermittlungsprozess.',
+      pol_1_h: '1. Verantwortliche Stelle',
+      pol_1_p: 'Verantwortlich für die Datenverarbeitung ist Mag. Lucyna Grochowska — Gabinet Psychologiczno-Psychoterapeutyczny, ul. Chwarznieńska 136–138, 81-602 Gdynia, Polen. Kontakt für Datenschutzanliegen: euro169@wp.pl, Tel. +48 664 411 496.',
+      pol_2_h: '2. Zwecke und Rechtsgrundlagen der Verarbeitung',
+      pol_2_p: 'Ihre personenbezogenen Daten werden ausschließlich zu folgenden Zwecken verarbeitet:',
+      pol_2_l1: 'Abschluss und Durchführung des Vermittlungs- und Beratungsvertrags (Art. 6 Abs. 1 lit. b DSGVO);',
+      pol_2_l2: 'Einschätzung der Partnerschaftskompatibilität anhand besonderer Datenkategorien (Gesundheit/Mobilität, Weltanschauung, Überzeugungen, Intimsphäre) — ausschließlich auf Grundlage Ihrer ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a DSGVO);',
+      pol_2_l3: 'Erfüllung gesetzlicher Pflichten der Verantwortlichen, z. B. steuer- und buchhaltungsrechtlicher Pflichten (Art. 6 Abs. 1 lit. c DSGVO).',
+      pol_3_h: '3. Datenempfänger und Bildschutz',
+      pol_3_p: 'Daten werden ausschließlich an Auftragsverarbeiter (z. B. Steuerberatung, Hosting, gesicherte E-Mail) sowie — in streng begrenztem Umfang und ohne Kontaktdaten — nur mit Ihrer ausdrücklichen Zustimmung an persönlich geprüfte Kandidaten weitergegeben. Keine Daten oder Fotos werden im Internet veröffentlicht.',
+      pol_4_h: '4. Trennung der Unterlagen und Datenminimierung',
+      pol_4_p: 'Die Unterlagen der Partnervermittlung sind vollständig von der medizinischen und psychologischen Dokumentation der Therapiepraxis getrennt. Interne Notizen der Psychologin werden niemals an Kandidaten weitergegeben und unterliegen der Schweigepflicht.',
+      pol_5_h: '5. Speicherdauer und Ihre Rechte',
+      pol_5_p: 'Auf Einwilligung beruhende Daten werden bis zum Widerruf oder Vertragsende gespeichert, danach nur im gesetzlich vorgeschriebenen Umfang (z. B. Steuerrecht). Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, jederzeitigen Widerruf Ihrer Einwilligung sowie Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde (UODO).',
+      pol_6_h: '6. Freiwilligkeit und technische Speicherung',
+      pol_6_p: 'Die Angabe Ihrer Daten ist freiwillig, aber für das Auswahlgespräch und die Vermittlung erforderlich. Diese Website verwendet keine Werbe-Cookies oder Tracking-Skripte; der lokale Speicher (localStorage) dient ausschließlich zum Merken der gewählten Sprache (PL / DE / RU).'
     },
     ru: {
       page_title: 'DOM RELACJI — Частный салон психологического подбора · Труймясто',
@@ -338,26 +651,26 @@
       nav_apply: 'Контакт',
       nav_btn: 'Записаться',
 
-      hero_coords_l: '54°31\'N 18°32\'E · ГДЫНЯ · СОПОТ · ГДАНЬСК',
-      hero_coords_r: 'ПО ПРЕДВАРИТЕЛЬНОЙ ЗАПИСИ · PL / RU',
+      hero_coords_l: 'UL. CHWARZNIEŃSKA 136–138 · ГДЫНЯ · ТРУЙМЯСТО',
+      hero_coords_r: 'ПО ПРЕДВАРИТЕЛЬНОЙ ЗАПИСИ · PL / DE / RU',
       hero_eye: 'ЧАСТНАЯ ПРАКТИКА ПОДБОРА ПАРТНЁРА',
       hero_title: 'Частный салон <em>осознанного</em> подбора.',
       hero_lead: 'Частное брачное агентство в Труймясте, которое лично ведёт психолог и клинический сексолог. Вместо приложений знакомств — спокойный разговор, вдумчивый анализ потребностей в отношениях и деликатный подбор людей, с которыми действительно хочется строить будущее.',
       hero_cta: 'Назначить конфиденциальную консультацию',
       hero_secondary: 'Смотреть 6 этапов',
 
-      tr_1_l: 'Локация',
-      tr_1_v: 'Гдыня · Сопот · Гданьск',
+      tr_1_l: 'Кабинет · Гдыня',
+      tr_1_v: 'ul. Chwarznieńska 136–138',
       tr_2_l: 'Ведение процесса',
       tr_2_v: 'Психолог и сексолог',
       tr_3_l: 'Стандарт приватности',
       tr_3_v: 'Ноль публичных анкет',
       tr_4_l: 'Телефон · 10:00–18:00',
 
-      fe_pill: 'ПЕРВЫЙ НАБОР · ТРУЙМЯСТО',
-      fe_title: 'Формируем первую камерную базу из <em>40–60 человек</em>.',
-      fe_desc: 'На этапе запуска приглашаем первых участников из Труймяста на особых условиях. Формат работы и возможную стоимость первичной беседы и анализа мы открыто оговариваем до встречи.',
-      fe_cta: 'Договориться о встрече',
+      pi_pill: 'ЛИЧНОЕ ПРИГЛАШЕНИЕ · ГДЫНЯ',
+      pi_title: 'Приглашаю лично на первую <em>беседу за чашкой кофе</em>.',
+      pi_desc: 'Каждое сотрудничество я начинаю со спокойной личной встречи наедине — без спешки и обязательств. Приглашаю вас в свой кабинет в Гдыне по адресу <strong>ul. Chwarznieńska 136–138</strong> (или онлайн, если так удобнее).',
+      pi_cta: 'Записаться на первую встречу',
 
       diff_eye: '01 / ПОДХОД',
       diff_title: 'Почему <em>психология отношений</em> меняет всё.',
@@ -459,15 +772,16 @@
 
       tie_eye: '05 / ФОРМАТЫ РАБОТЫ',
       tie_title: 'Как мы можем <em>работать</em>.',
-      tie_sub: 'Детали и стоимость обсуждаем индивидуально после первой беседы. Сейчас открыт первый набор в базу в Труймясте.',
+      tie_sub: 'Мы начинаем с Базового старта и личной беседы. Детали и стоимость дальнейшего сопровождения определяются индивидуально.',
 
       t1_k: '01 / НА СТАРТЕ',
-      t1_n: 'База основателей',
-      t1_s: 'Для первых 40–60 участников, формирующих базу в Труймясте.',
-      t1_l1: 'Личная ознакомительная беседа и верификация',
-      t1_l2: 'Конфиденциальное внесение в базу — ничего не попадает в сеть',
-      t1_l3: 'Приоритет при начале первых подборов',
-      t1_p: 'Стартовые условия (бесплатно или с оплатой первичного анализа — уточняется до встречи)',
+      t1_n: 'Базовый старт',
+      t1_s: 'Первая встреча, спокойное знакомство с услугой и создание вашего конфиденциального профиля в базе.',
+      t1_l1: 'Первая личная встреча с психологом в кабинете в Гдыне (ul. Chwarznieńska 136–138) или онлайн',
+      t1_l2: 'Подробный рассказ о всём процессе подбора, правилах приватности и ответы на все вопросы',
+      t1_l3: 'Разговор о ваших ожиданиях и внесение конфиденциального профиля в закрытую базу',
+      t1_l4: 'Совместный выбор дальнейшего формата (Активное сопровождение или VIP) — без давления',
+      t1_p: 'Разовая оплата за первую встречу и создание профиля — озвучивается заранее',
 
       t2_k: '02 / ПОЛУГОДОВАЯ ПРОГРАММА',
       t2_n: 'Активное сопровождение',
@@ -501,7 +815,7 @@
       founder_note: 'магистр Люцина Гроховска · Психолог, Клинический сексолог · Гдыня',
       f_eye: '06 / РУКОВОДИТЕЛЬ ПРОЦЕССА',
       f_name: 'магистр Люцина <em>Гроховска</em>',
-      f_bio: 'Психолог с 8-летним клиническим опытом, психотравматолог, психотерапевт и клинический сексолог (в процессе сертификации). Консультации проводит лично на польском и русском языках под постоянной супервизией.',
+      f_bio: 'Психолог с 8-летним клиническим опытом, психотравматолог, психотерапевт и клинический сексолог (в процессе сертификации). Консультации проводит лично на польском, немецком и русском языках под постоянной супервизией.',
 
       cb1_l: 'Психологическая практика',
       cb1_v: 'Психолог · 8 лет клинического опыта',
@@ -510,7 +824,7 @@
       cb3_l: 'Опыт и отношения',
       cb3_v: 'Психотравматолог · Психотерапевт (в процессе сертификации)',
       cb4_l: 'Стандарты работы',
-      cb4_v: 'Постоянная супервизия · Консультации PL и RU',
+      cb4_v: 'Постоянная супервизия · PL, DE и RU',
 
       eth_h: 'Чёткая граница: агентство и кабинет психотерапии',
       eth_p: 'Мы не совмещаем роли: клиенты брачного агентства не проходят одновременно психотерапию у магистра Люцины Гроховской, а действующие пациенты терапевтического кабинета не включаются в базу агентства. Услуга заключается в психологическом подборе пары и не является психотерапией.',
@@ -520,8 +834,8 @@
       disc_title: 'Ноль открытых баз',
       disc_body: 'Ваша история, профессия и образ известны исключительно магистру Люцине Гроховской. Внутренние заметки психолога никогда не передаются кандидатам.',
 
-      q1_q: 'Как устроена оплата за вход и программы?',
-      q1_a: 'На этапе формирования первой базы в Труймясте действуют стартовые условия — формат работы и возможную стоимость первичной беседы и анализа мы подтверждаем до встречи. Стоимость программ «Активное сопровождение» и VIP определяется индивидуально после консультации.',
+      q1_q: 'Как проходят первая встреча и оплата?',
+      q1_a: 'Мы начинаем с Базового старта — первой беседы в кабинете на ul. Chwarznieńska 136–138 в Гдыне или онлайн, знакомства со всеми этапами и создания конфиденциального профиля. Разовую стоимость первой встречи мы сообщаем заранее, а программы «Активное сопровождение» и VIP рассчитываются индивидуально.',
       q2_q: 'Кто имеет доступ к моим данным и фотографиям?',
       q2_a: 'Только магистр Люцина Гроховска. Контакты (фамилия, телефон, адрес) и фото не публикуются в сети. Ограниченное описание и снимки показываются только проверенным кандидатам и исключительно с вашего согласия.',
       q3_q: 'Смогут ли обратиться люди старшего возраста без компьютера?',
@@ -546,17 +860,18 @@
       fn_phone: 'Телефон или мессенджер',
       fn_email: 'Электронная почта',
       fn_venue: 'Предпочитаемое место консультации',
-      fn_v1: 'Гдыня — личная встреча',
+      fn_v1: 'Гдыня, ul. Chwarznieńska 136–138 — лично',
       fn_v2: 'Сопот / Гданьск — по согласованию',
       fn_v3: 'Онлайн-консультация (видео)',
       fn_lang: 'Предпочитаемый язык беседы',
       fn_l_pl: 'Польский язык (PL)',
+      fn_l_de: 'Немецкий язык (DE)',
       fn_l_ru: 'Русский язык (RU)',
       fn_notes: 'Несколько слов о ваших ожиданиях',
       fn_notes_p: 'Что важно для вас на данном этапе жизни?',
       fn_rodo_pre: 'Я даю согласие на связь по вопросу первичной консультации и ознакомился(лась) с ',
       fn_rodo_link: 'Политикой конфиденциальности',
-      inv_val: 'Условия участия и возможная оплата за первичную диагностику подтверждаются индивидуально · Полная конфиденциальность',
+      inv_val: 'Разовая оплата за Базовый старт сообщается до встречи · Полная конфиденциальность',
       fn_submit: 'Отправить заявку',
       fn_sending: 'Отправка заявки...',
       fn_ok_live: 'Спасибо. Ваша конфиденциальная заявка направлена лично магистру Люцине Гроховской. Мы свяжемся с вами в течение 48 часов.',
@@ -609,7 +924,7 @@
       sv_next: 'Далее →',
       sv_submit: 'Отправить анкету',
 
-      foot_loc: 'Труймясто (Гдыня · Сопот · Гданьск)',
+      foot_loc: 'ul. Chwarznieńska 136–138, Гдыня · Труймясто',
       foot_privacy: 'Политика конфиденциальности',
       foot_top: 'Наверх ↑',
 
@@ -632,7 +947,7 @@
       pol_5_h: '5. Срок хранения и ваши права',
       pol_5_p: 'Данные на основании согласия хранятся до его отзыва или завершения договора, а затем лишь в сроки, требуемые законом (например, налоговым). Вы имеете право на доступ, исправление, удаление, ограничение обработки, перенос данных, отзыв согласия в любой момент и жалобу в UODO.',
       pol_6_h: '6. Добровольность данных и технические файлы',
-      pol_6_p: 'Предоставление данных добровольно, но необходимо для проведения интервью и оказания услуг подбора. Сайт не использует рекламные cookie и трекинг; localStorage служит лишь для запоминания языка (PL / RU).'
+      pol_6_p: 'Предоставление данных добровольно, но необходимо для проведения интервью и оказания услуг подбора. Сайт не использует рекламные cookie и трекинг; localStorage служит лишь для запоминания языка (PL / DE / RU).'
     }
   };
 
@@ -643,15 +958,14 @@
   var romans = ['I', 'II', 'III', 'IV', 'V', 'VI'];
 
   /* Apply feature flags cleanly */
-  if (!CONFIG.foundingEdition) document.body.classList.add('no-founding');
   if (!CONFIG.surveyEnabled) document.body.classList.add('no-survey');
 
   function detectInitialLang() {
     try {
-      var match = window.location.search.match(/[?&]lang=(pl|ru)/i);
+      var match = window.location.search.match(/[?&]lang=(pl|de|ru)/i);
       if (match) return match[1].toLowerCase();
       var saved = window.localStorage.getItem('dom_relacji_lang');
-      if (saved === 'pl' || saved === 'ru') return saved;
+      if (saved === 'pl' || saved === 'de' || saved === 'ru') return saved;
     } catch (e) {}
     return 'pl';
   }
@@ -720,7 +1034,7 @@
   }
 
   function applyLang(next) {
-    lang = next === 'ru' ? 'ru' : 'pl';
+    lang = (next === 'ru' || next === 'de') ? next : 'pl';
     saveLang(lang);
     document.documentElement.lang = lang;
     var isPrivacy = document.body.getAttribute('data-page') === 'privacy';
@@ -902,11 +1216,11 @@
 
       var mailBody =
         'Tryb: Szybki kontakt\n' +
-        'Imię / Имя: ' + name + '\n' +
+        'Imię / Name / Имя: ' + name + '\n' +
         'Telefon / Телефон: ' + phone + '\n' +
         'E-mail: ' + email + '\n' +
-        'Miejsce / Формат: ' + venue + '\n' +
-        'Język / Язык: ' + prefLang + '\n\n' + notes;
+        'Miejsce / Ort / Формат: ' + venue + '\n' +
+        'Język / Sprache / Язык: ' + prefLang + '\n\n' + notes;
 
       sendInquiry(
         { from_name: name, email: email, phone: phone, venue: venue, preferred_language: prefLang, message: notes },
